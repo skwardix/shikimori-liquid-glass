@@ -1,0 +1,3468 @@
+/* Shikimori — Liquid Glass. Desktop theme for light mode.
+   Functional legacy rules are retained below; current LG components follow.
+   Original source and working backups are preserved separately. */
+@import url(https://css-club.web.app/css/fixed_cover.min.css);
+
+@import url(https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css);
+
+@import url(https://css-club.web.app/css/rate_module.min.css);
+
+@import url(https://css-club.web.app/css/favorites_grid.min.css);
+
+@import url(https://css-club.web.app/css/u-carousel.css);
+
+@import url(https://css-club.web.app/css/custom_tabs.css);
+
+@import url(https://css-club.web.app/css/custom_posters.min.css);
+/* Тёмное оформление кода в настройках внешнего вида сайта */
+@import url(https://css-club.web.app/css/CodeMirror_dark.css);
+
+@import url(https://css-club.web.app/css/profile-content-layout-v1.css);
+
+@import url(https://shiki-theme.web.app/test/use-tabs.css);
+
+@import url("https://raw.githubusercontent.com/ed-main/ed-main.github.io/master/cssfiles/q03_history_bookmarks.css");
+
+/* Альтернативный макет для достижений в профиле */
+@import url(https://css-club.web.app/css/profile-achievements-layout-v1.css);
+#profiles_show .achievements > .cc-2 > .c-column > [class*="cc-"] {
+  --steps: 0 !important;
+}
+  html { overflow: visible; }
+  body { overflow: overlay; }
+  body::-webkit-scrollbar { width: 7.9px; }
+  body::-webkit-scrollbar-track { background: transparent; }
+  body::-webkit-scrollbar-thumb {
+    background: rgba(226, 226, 226, 0.5);
+    border-radius: 7px;
+ }
+
+body,
+.l-top_menu-v2,
+.l-top_menu-v2 .menu-dropdown .submenu {
+  background-color: var(--theme-background-color) !important;
+}
+
+body {
+    background-color: #e9a32c !important;
+}
+
+.l-top_menu, .b-feedback {
+position: fixed;
+top: 0;
+left: 0;
+right: 0;
+}
+.b-comments-notifier {
+top: 31px !important;
+}
+.p-profiles-show .lifetime {
+    display:none;
+}
+
+.c-column.c-right.c-right.c-right {
+width: 100%;
+}
+
+.b-club.c-colum.avatar {
+width: auto;
+margin-right: 0;
+}
+
+.p-profiles .profile-head .c-info .c-lists-info .b-stats_bar .compatibility {
+display: none;
+}
+
+.l-page {
+    margin-top: 33px;
+  	border-radius: 20px;
+}
+
+/* Небольшое скругление постеров аниме/манги/персонажей/людей */
+.b-catalog_entry .image-cutter {
+  border-radius: 20px;
+}
+
+/*тень аватарки*/
+.p-profiles .profile-head .c-brief .avatar img {
+  border-radius: 45%;
+  box-shadow:1px 1px 6px 0px;
+	margin-left:7px;
+}
+header.head h1, header.head h2 {
+    border-bottom: none;
+    display: inline-block;
+    color: var(--headline-color);
+    font-family: var(--font-alt);
+    font-size: 30px;
+    margin: 0;
+    font-weight: 505;
+}
+.p-profiles-show {
+  /* Отступы между колонками */
+  --favorites-gutters: 8px;
+}
+.p-profiles .about.block .b-spoiler label {
+  border: none;
+  display: inline-block !important;
+  font-weight: bold; /* толщина шрифта, можно убрать, если не нужно */
+  color: #000; /* цвет текста спойлера */
+  background: #e8ebef; /* цвет фона спойлера */
+  height: 30px; 
+  width: 100%;
+  font-size: 12pt; /* размер шрифта текста на спойлере */
+  padding-top: 3px; 
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+.p-profiles .about.block .b-spoiler .after:before, .about.block .b-spoiler .before:before {
+  content: '';
+}
+
+.p-profiles .about.block .b-spoiler .before {
+  width: 100%; 
+  height: 50px;
+  display: inline-block !important;
+  margin-top: -50px;
+}
+
+.b-user.c-column.avatar {
+    width: auto;
+    margin-right: 4%;
+    float: none;
+}
+
+/*убираю хрень у история и тд*/
+.midheadline, .subheadline {
+    font-size: 15px;
+    line-height: 30px;
+    padding: 0 10px;
+    border-radius: 15px;
+}
+
+.headline, .midheadline, .subheadline {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    background: var(--headline-background-color);
+    border-left: none; 
+    color: var(--headline-color);
+    font-family: var(--font-alt);
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 0.13px;
+    line-height: 1.65;
+    margin-bottom: 10px;
+    padding: 4px 10px 2px;
+    position: relative;
+    text-transform: uppercase;
+    -webkit-transition: color 0.2s ease;
+    transition: color 0.2s ease;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Тёмные полупрозрачные подзаголовки блоков */
+.subheadline {
+  background-color: rgba(69, 126, 209,0.5);
+}
+
+@keyframes pulse {
+  to { transform: scale(1.2); }
+}
+
+/* Круглые аватарки везде! (почти) */
+.avatar img {
+  border-radius: 50%;
+}
+
+.subheadline>a:hover{
+  color:black;
+  text-decoration:none;
+}
+
+.tooltip.minified .tooltip-inner {
+  	border-radius: 15px;
+}
+
+.l-top_menu-v2 .menu-dropdown>span:hover{
+	background-color: rgba(23, 96, 147,0);
+}
+
+/*круглая верхняя "профиль"*/
+
+/*Верхнее меню */
+.l-top_menu-v2 .global-search input{
+	border-radius: 10px;  
+  	width:94%;
+  	margin-left:71px;
+}
+
+.l-top_menu-v2 .global-search .search-marker:before{
+	margin-left: 84px;  
+}
+
+.l-top_menu-v2 .global-search .hotkey-marker{
+	margin-right: 11px; 
+  	border-radius: 10px;
+}
+
+/*фидбек*/
+.b-feedback>.marker-positioner>.marker-text{
+	border-radius: 15px; 
+}
+
+/*первый столбик аниме*/
+.b-stats_bar.anime .bar .first {
+    border-radius: 10px 0px 0px 10px;
+    background: #4682b4;
+ 	color: #4682b4;
+}
+/*второй столбик аниме*/
+.b-stats_bar.anime .bar .second {
+    background: #79A9CF;
+  	color:#79A9CF;
+}
+
+.b-stats_bar .bar .third {    
+    border-radius: 0px 10px 10px 0px;
+  	background: #123334;
+  	color: #123334;
+}
+
+.p-profiles .profile-head .c-history .entry img {
+    border-radius: 10px;
+}
+
+.b-link_button:hover {
+    background-color: rgba(23, 96, 147,1);
+    border-color: #1c72ae;
+    color: #fff;
+    text-decoration: none;
+}
+
+.p-profiles .profile-head .c-info .c-additionals {
+    display:none;
+}
+
+/*первый столб манга*/
+.b-stats_bar.manga .bar .first {
+    border-radius: 10px 0px 0px 10px;
+  	background: #e58c25;
+  	color:#e58c25;
+}
+
+/*второй столб манга*/
+.b-stats_bar.manga .bar .second {
+    border-radius: 0px 10px 10px 0px;
+  	background: #f9ab4b;
+  	color:#f9ab4b;
+}
+
+/*Кнопки Список Аниме и Список Манги*/
+.b-stats_bar a.title {
+    color: var(--link-color);
+    cursor: pointer;
+    font-weight: 750;
+    font-size: 15px;
+}
+
+.b-stats_bar a.title:hover {
+    color: var(--link-color);
+    cursor: pointer;
+    font-weight: 750;
+    font-size: 15px;
+}
+
+.l-top_menu-v2 .logo-container .logo{
+ 	display:none; 
+}
+
+.b-stats_bar .stat_names .stat_name:after {
+
+  	margin: 1px;
+}
+
+/*опустил вниз под аватаркой*/
+.p-profiles .profile-head .c-brief .avatar .profile-actions {
+    margin-top: 20px;
+  	margin-left:7px;
+}
+
+.bar.vertical {
+    border-bottom: none;
+}
+
+/* Размеры полосок аниме/манги */
+.p-profiles-show .b-stats_bar .bar {
+  line-height: 5px; /* Высота полосок (Сейчас: 8px) */
+}
+
+/* Замена постера для Рукии*/
+[href*="characters/6-rukia-kuchiki"] {
+	--show-default: 0;
+	--custom-image: url(https://i.pinimg.com/564x/3d/05/28/3d0528f2c477e8834fae83acf3677527.jpg);
+}
+
+#profiles_show .achievements .b-achievement .border{
+    border: 3px solid;
+}
+/* Запланировано */
+.b-add_to_list.planned .trigger, .b-add_to_list.planned .option {
+    border-radius: 15px;
+  	background: #daf1ff;
+    border-color: #daf1ff;
+}
+
+/* Надпись «Удалить из списка» */
+.b-add_to_list .expanded-options .remove-trigger .text {
+  border-radius: 15px;
+}
+
+/* Отложено */
+.b-add_to_list.on_hold .trigger,
+.b-add_to_list.on_hold .option {
+  background: #EBEEF1;
+  border-color: #DBE0E6;
+  color: #7b8084;
+  border-radius: 15px;
+}
+
+/* Смотрю */
+.b-add_to_list.watching .trigger,
+.b-add_to_list.watching .option {
+  background: #daf1ff;
+  border-color: #bce6ff;
+  color: var(--link-color);
+    border-radius: 15px;
+}
+
+/* Пересматриваю */
+.b-add_to_list.rewatching .trigger,
+.b-add_to_list.rewatching .option {
+  background: #daf1ff;
+  border-color: #bce6ff;
+  color: var(--link-color);
+      border-radius: 15px;
+}
+
+/* Просмотрено */
+.b-add_to_list.completed .trigger,
+.b-add_to_list.completed .option {
+  background: #EEF6DC;
+  border-color: #E0EFC0;
+  color: #419541;
+      border-radius: 15px;
+}
+
+/* Брошено */
+.b-add_to_list.dropped .trigger,
+.b-add_to_list.dropped .option {
+  background: #FEDDDF;
+  border-color: #FEC2C5;
+  color: #FC575E;
+  border-radius: 15px;
+}
+
+.stat_names .stat_name>a::before {
+    font-weight: normal;
+    content: '';
+    display: inline-block;
+    vertical-align: top;
+    width: 0.5rem;
+    height: 0.5rem;
+    margin: 0.75rem 1rem 1rem 1rem;
+    background: #a5a5ff;
+    border-radius: 50%;
+    padding: 0 0;
+    margin-top: 5px;
+}
+
+.b-stats_bar .stat_names .stat_name .size {
+    display: inline-block;
+    white-space: normal;
+}
+
+.b-stats_bar .stat_names {
+    font-size: 13px;
+    line-height: 1.4;
+  	display:flex;
+}
+.b-stats_bar .stat_names .stat_name:after {
+    display:none;
+}
+
+.anime .stat_names .stat_name[data-type="completed"] {
+order: -1;
+}
+.manga .stat_names .stat_name[data-type="completed"] {
+order: -1;
+}
+
+/*#4682b4*/
+
+/*верхняя полоса(прозрачная меню)*/
+.l-top_menu-v2 .menu-dropdown.main .submenu {
+width: 135%;
+}
+
+/*верхняя полоса(прозрная кнопка профиль)*/
+
+/*верхняя полоса справа(прозрная кнопка профиль)*/
+#profiles_show > header > div.menu-dropdown.profile > div{
+background-color:rgba(0,0,0,0);
+}
+
+/*турниры прозрачные*/
+.l-top_menu-v2 .menu-icon.contest {
+background-color:rgba(0,0,0,0);
+}
+
+/*форум прозрачный*/
+.l-top_menu-v2 .menu-icon.forum {
+background-color:rgba(0,0,0,0);
+}
+
+.l-top_menu-v2 .menu-dropdown.profile>span {
+background-color: rgba(0,0,0,0);
+}
+.l-top_menu-v2 .menu-dropdown.profile>span a:hover{
+background-color: rgba(0,0,0,0);
+}
+
+.anime .stat_names .stat_name[data-type='completed']>a::before{
+background: #4682b4;
+}
+
+.anime .stat_names .stat_name[data-type='planned']>a::before,.anime .stat_names .stat_name[data-type='watching,rewatching']>a::before,.anime .stat_names .stat_name[data-type='on_hold']>a::before{
+background:#79A9CF;
+}
+
+.anime .stat_names .stat_name[data-type='dropped']>a::before{
+background: #123334;
+}
+
+.manga .stat_names .stat_name[data-type="completed"]>a::before{
+background:#e58c25;
+}
+.manga .stat_names .stat_name[data-type="planned"]>a::before,.manga .stat_names .stat_name[data-type="watching,rewatching"]>a::before{
+background:#f9ab4b;
+}
+
+.l-top_menu-v2 .submenu {
+    background: rgba(0,0,0,0);
+    border-bottom: 0px solid #4e5257;
+    border-left: 0px solid #4e5257;
+    border-right: 0px solid #4e5257;
+
+}
+
+.bar.vertical .line .bar-container .bar.min {
+    min-height: 2px;
+    border-radius: 10px;
+}
+
+/*верхняя полоса(прозрная кнопка профиль)*/
+#profiles_show > header > div.menu-logo > div > span.submenu-triangle.icon-profile{
+background-color:rgba(0,0,0,0);
+font-weight: 800;
+}
+
+.headline, .midheadline, .subheadline {
+	transition: 1s;
+}
+
+.l-top_menu-v2 .menu-dropdown>span {
+    background-color: rgba(0,0,0,0);
+    font-weight: 700;
+}
+
+.tooltip-arrow {
+    background: none;
+}
+
+.b-tooltipped.dotted {
+ border-bottom: 0px dashed #bbb; 
+}
+
+.p-profiles .profile-head .c-history .entry {
+ border-top: 0px dashed #DDD; 
+}
+#profiles_show > section > div > div.profile-head > div.c-info > div.c-lists-info > div.b-stats_bar.manga > a{
+color:#855924;
+}
+.b-stats_bar .stat_names .stat_name .size:before{
+content: ' - ';
+}
+.b-stats_bar .stat_names .stat_name .size::after{
+content: ' ';
+}
+.b-stats_bar a.title {
+    font-size: 15.3px;
+}
+
+.p-profiles .profile-head .c-history .entry .misc {
+    font-size: 12px;
+}
+.bar.vertical .line .x_label {
+    font-weight: 700;
+}
+.b-form input[type=submit]:hover {
+    background-color:rgba(69, 126, 209,1);
+    border-radius: 10px;
+  	color:white;
+}
+.b-form input[type=submit] {
+	background-color:rgba(69, 126, 209,0.5);
+    border-radius: 10px;
+	color:#176093;
+}
+.ProseMirror {
+	border-radius:10px;
+  font-size: 13px;
+}
+.l-top_menu-v2 .menu-dropdown.main .submenu>a {
+    font-weight: 700;
+}
+.l-top_menu-v2 .menu-icon.forum{
+  transition:1s;
+}
+.l-top_menu-v2 .menu-icon.forum:hover{
+background-color:rgb(0,0,0,0.2);
+border-radius:10px;
+    transition:1s;
+}
+.l-top_menu-v2 .menu-icon.contest{
+  transition:1s;
+}
+.l-top_menu-v2 .menu-icon.contest:hover{
+background-color:rgb(0,0,0,0.2);
+border-radius:10px;
+  transition:1s;
+}
+.l-top_menu-v2 .menu-icon.mail{
+transition:1s;
+}
+.l-top_menu-v2 .menu-icon.mail:hover{ 
+background-color:rgb(0,0,0,0.2);
+border-radius:10px;
+transition:1s;
+}
+.l-footer {
+    visibility:hidden;
+}
+
+.b-options-floated a, .b-options-floated .link {
+    font-size: 14px;
+    font-weight: 500;
+}
+.l-top_menu-v2 .global-search .search-results {
+    width: 94%;
+    z-index: 1001;
+    margin-left: 71px;
+    border-radius: 10px;
+}
+.l-top_menu-v2 .global-search .search-results .search-mode, .l-top_menu-v2 .global-search .search-results .b-db_entry-variant-list_item {
+    font-size: 15px;
+}
+.bar.horizontal .line .bar-container .bar.min {
+    min-width: 1px;
+    border-radius: 10px;
+}
+.b-comment>.inner header img {
+    margin: 2px 10px 7px 0;
+    width: 48px;
+	border-radius:10px;
+}
+.tooltip-inner {
+    background-color: white;
+    border: 0px solid #999999;
+	border-radius:10px;
+}
+.b-user_history-line .id {
+    display: none;
+}
+
+.l-top_menu-v2 .menu-dropdown.main>span:not(.mobile):focus{
+	background-color:rgba(0,0,0,0);
+}
+.l-top_menu-v2 .global-search .search-results .nothing_found.active, .l-top_menu-v2 .global-search .search-results .nothing_found:focus, .l-top_menu-v2 .global-search .search-results .b-db_entry-variant-list_item.active, .l-top_menu-v2 .global-search .search-results .b-db_entry-variant-list_item:focus, .l-top_menu-v2 .global-search .search-results .search-mode.active, .l-top_menu-v2 .global-search .search-results .search-mode:focus {
+    border-radius: 0px 10px 0px 0px;
+}
+
+/*ГЛАВНАЯ Страница*/
+/*мой список*/
+.p-dashboards-show .v2 .my-list {
+    height: 100%;
+    border-radius: 10px;
+}
+
+.p-dashboards-show .v2 .headline{
+    background-color: rgba(69, 126, 209,0.5);
+	border-radius:10px;
+}
+
+#profiles_show > div:nth-child(16) > div{
+border-radius:10px;
+}
+.p-dashboards-show .v2 .fc-user-sections .f-tags.ranobe-tags .forum-container .b-link_button{
+border-radius:10px;
+}
+.p-dashboards-show .v2 .fc-user-sections .tag-link.ranobe-tag {
+    color: #c41c1c;
+    background-color: rgba(201, 81, 81,0.6);
+    border: 1px solid rgba(201, 81, 81,0.6);
+    -webkit-transition: color 0.25s ease, background-color 0.25s ease, border-color 0.25s ease;
+    transition: color 0.25s ease, background-color 0.25s ease, border-color 0.25s ease;
+}
+#dashboards_show > section > div > div > div:nth-child(2) > div > div.f-sections > div.fc-headlines > div:nth-child(1) > div{
+	color:#4682b4;
+  	background-color:rgba(121, 169, 207,0.6);
+}
+#dashboards_show > section > div > div > div:nth-child(2) > div > div.f-sections > div.fc-headlines > div:nth-child(2) > div{
+	color:#e58c25;
+  	background-color:rgba(249, 171, 75,0.6);
+}
+.p-dashboards-show .v2 .fc-user-sections .tag-link.anime-tag {
+    color: #4682b4;
+    background-color: rgba(121, 169, 207,0.6);
+    border: 1px solid rgba(121, 169, 207,0.6);
+
+}
+.p-dashboards-show .v2 .fc-user-sections .tag-link.manga-tag {
+    color:#e58c25;
+  	background-color:rgba(249, 171, 75,0.6);
+    border: 1px solid rgba(249, 171, 75,0.6);
+}
+#dashboards_show > section > div > div > div:nth-child(2) > div > div.f-sections > div.fc-headlines > div:nth-child(3) > div{
+	color:#c41c1c;
+  	background-color:rgba(201, 81, 81,0.6);
+}
+.history-page a[href ^= "/a"]:before {
+    content: 'Аниме ';
+    color: #79A9CF;
+    border: 2px solid #4682b4;
+}
+
+.history-page a[href ^= "/m"]:before {
+    content: 'Манга ';
+    color: #f9ab4b;
+    border: 2px solid #e58c25;
+}
+.p-dashboards-show .v2 .create-topic {
+    margin-top: 2px;
+}
+.b-link_button.dark {
+    background-color: rgba(69, 126, 209,0.5);
+    border-color: rgba(69, 126, 209,0.5);
+    color: #25313b;
+  	border-radius:10px;
+}
+.l-top_menu-v2 .menu-dropdown.active>span {
+    background: rgba(0,0,0,0);
+}
+.l-top_menu-v2 .menu-dropdown>span {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+   background: rgba(0,0,0,0);
+}
+.l-top_menu-v2 .menu-logo {
+    width: 279px;
+}
+
+.p-user_rates-index .list-lines tr.edit-form form {
+    background: rgba(69, 126, 209,0.5);
+    border-bottom: 1px solid rgba(69, 126, 209,0.5);
+    border-top: 1px solid rgba(69, 126, 209,0.5);
+    display: block;
+    margin: 5px 0;
+    overflow: hidden;
+    padding: 5px 25px 10px 35px;
+    -webkit-transition: height 0.25s ease;
+    transition: height 0.25s ease;
+}
+
+.b-input select {
+    max-width: 100%;
+    border-radius: 10px;
+}
+.p-user_rates-index .list-lines tr.edit-form .b-input.integer input {
+    width: 67px;
+    border-radius: 10px;
+}
+
+/*Новая часть кода*/
+/*Закругление Фоток в избранном*/
+#cutted_covers_1 .image-cutter{
+	border-radius: 10px;
+}
+
+/*Анимация в Избранном*/
+.p-profiles-show .cc-favourites .c-column {
+  transform: scale(1);
+  position: relative;
+  z-index: 1;
+  border-radius: 10px;
+  transition: 0.5s;
+}
+
+.p-profiles-show .cc-favourites .c-column:hover {
+  animation: pulse 0.3s forwards;
+  transform: scale(1.2);
+  transition: transform 0.3s ease; /* Плавное увеличение */
+  z-index: 10;
+    border-radius: 10px;
+}
+
+/* Legacy visual defaults: retained for components not yet redesigned. */
+
+/* ---------- палитра ---------- */
+:root {
+  --y2k-bg:      #dce0e5;   /* фон страницы */
+  --y2k-panel:   #f4f5f7;   /* панели/блоки */
+  --y2k-panel-2: #e7eaee;   /* вложенные блоки */
+  --y2k-frame:   #97a1ad;   /* серая рамка */
+  --y2k-navy:    #2a3b5c;   /* тёмно-синий (рамки, меню) */
+  --y2k-navy-hi: #4c5f80;   /* верх градиента */
+  --y2k-ink:     #1c2430;   /* текст */
+  --y2k-muted:   #5c6674;   /* второстепенный текст */
+  --y2k-bronze:  #b87333;   /* бронзовый акцент (стрелки, манга) */
+  --y2k-blue:    #2f5f8f;   /* corporate blue (аниме) */
+  --y2k-blue-2:  #7d8a9e;
+}
+
+/* ---------- фон и контейнер ---------- */
+/* !important — перебивает базовый body{background-color:#e9a32c !important} */
+body {
+  background: var(--y2k-bg) !important;
+  font-family: Verdana, Tahoma, sans-serif;
+  font-size: 12px;
+  color: var(--y2k-ink);
+}
+
+/* мягкий вертикальный градиент, как у philia995.com */
+.l-page::before {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background: linear-gradient(180deg, #eef1f4 0%, #cfd9e4 100%);
+}
+.l-page {
+  background: transparent;
+  position: relative;
+  z-index: 1;
+}
+
+/* ---------- верхнее меню — тёмно-синяя «шапка сайта» ---------- */
+/* !important — перебивает базовое !important-правило меню */
+.l-top_menu-v2 {
+  background: linear-gradient(180deg, var(--y2k-navy-hi), var(--y2k-navy)) !important;
+  border-bottom: 2px solid var(--y2k-frame-d, #1d2a40);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, .3);
+}
+.l-top_menu-v2 .menu-dropdown > span,
+.l-top_menu-v2 .menu-icon {
+  color: #e8ecf2;
+  text-shadow: 0 1px 0 rgba(0, 0, 0, .4);
+}
+.l-top_menu-v2 .menu-dropdown > span:hover,
+.l-top_menu-v2 .menu-icon:hover {
+  background: var(--y2k-navy-hi);
+  border-radius: 3px;
+}
+/* выпадающие подменю — светлые панели с рамкой */
+.l-top_menu-v2 .submenu {
+  background: var(--y2k-panel) !important; /* перебивает базу */
+  border: 1px solid var(--y2k-frame);
+  border-radius: 0 0 3px 3px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, .25);
+}
+.l-top_menu-v2 .submenu a { color: var(--y2k-ink); }
+.l-top_menu-v2 .submenu a:hover { background: var(--y2k-panel-2); }
+/* поиск — «поле формы» старого веба */
+.l-top_menu-v2 .global-search input {
+  background: #fff;
+  border: 1px solid var(--y2k-frame);
+  border-radius: 3px;
+  box-shadow: inset 1px 1px 2px rgba(0, 0, 0, .12);
+}
+
+/* ---------- заголовки блоков — синие плашки с градиентом ---------- */
+.headline, .midheadline, .subheadline {
+  background: linear-gradient(180deg, var(--y2k-navy-hi), var(--y2k-navy));
+  border: 1px solid #1d2a40;
+  border-radius: 3px;
+  color: #fff;
+  font-family: Verdana, Tahoma, sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .06em;
+  line-height: 2;
+  text-shadow: 0 1px 0 rgba(0, 0, 0, .4);
+}
+.subheadline::after {
+  content: ' »';                 /* фирменная стрелка RealtyBid */
+  color: #f3c48f;
+}
+.subheadline > a { color: #fff; }
+.subheadline > a:hover { color: #f3c48f; text-decoration: none; }
+
+/* ---------- панели блоков — «двойная рамка» старого веба ---------- */
+/* внешняя рамка + внутренняя белая кайма (outline-offset внутрь) */
+.profile-content > .block,
+.profile-content > .cc-2.block,
+.p-profiles-show .achievements {
+  background: var(--y2k-panel);
+  border: 1px solid var(--y2k-frame);
+  border-radius: 3px;
+  outline: 3px solid var(--y2k-panel);
+  outline-offset: -7px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, .18);
+  padding: 12px;
+}
+/* «Лента» и «Друзья/Клубы» тоже в рамке */
+.p-profiles-show .cc-2a.m30 .c-column.m0 {
+  background: var(--y2k-panel-2);
+  border: 1px solid var(--y2k-frame);
+  border-radius: 3px;
+  padding: 6px 8px;
+}
+
+/* ---------- шапка профиля ---------- */
+.p-profiles .profile-head .c-brief .avatar img {
+  border-radius: 8px;
+  border: 4px solid #fff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, .35);
+}
+/* ник — крупный синий с белой «выдавкой» */
+.p-profiles .profile-head header.head h1 {
+  color: var(--y2k-navy);
+  font-family: Verdana, Tahoma, sans-serif;
+  font-weight: 700;
+  text-shadow: 1px 1px 0 #fff;
+}
+/* полоски статистики аниме/манги — приглушённые corporate blue / bronze */
+.p-profiles-show .b-stats_bar.anime .bar .first  { background: #2f5f8f; color: #2f5f8f; border-radius: 3px 0 0 3px; }
+.p-profiles-show .b-stats_bar.anime .bar .second { background: #7d8a9e; color: #7d8a9e; }
+.p-profiles-show .b-stats_bar.anime .bar .third  { background: #97a1ad; color: #97a1ad; border-radius: 0 3px 3px 0; }
+.p-profiles-show .b-stats_bar.manga .bar .first  { background: #b87333; color: #b87333; border-radius: 3px 0 0 3px; }
+.p-profiles-show .b-stats_bar.manga .bar .second { background: #d19a66; color: #d19a66; }
+.p-profiles-show .b-stats_bar.manga .bar .third  { background: #97a1ad; color: #97a1ad; border-radius: 0 3px 3px 0; }
+.p-profiles-show .b-stats_bar .bar {
+  border: 1px solid var(--y2k-frame);
+  border-radius: 3px;
+}
+/* точки-маркеры статов */
+.p-profiles-show .b-stats_bar .stat_names .stat_name::before { border-radius: 0; }
+
+/* ---------- «время на аниме» и активность ---------- */
+.p-profiles-show .lifetime .bar { border: 1px solid var(--y2k-frame); border-radius: 3px; }
+.p-profiles-show .activity .graph .bar { background: var(--y2k-blue); }
+.p-profiles-show .activity .graph .bar.max { background: var(--y2k-navy); }
+
+/* ---------- избранное и постеры: светлые рамки (весь сайт) ---------- */
+#cutted_covers_1 .image-cutter,
+.b-catalog_entry .image-cutter {
+  border-radius: 3px !important;   /* перебивает базовое скругление 10–20px */
+  border: 1px solid var(--y2k-frame);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, .15);
+}
+.p-profiles-show .cc-favourites .c-column:hover {
+  box-shadow: 0 4px 10px rgba(0, 0, 0, .25); /* глубже ховер */
+}
+
+/* ---------- достижения ---------- */
+#profiles_show .achievements .b-achievement .border {
+  border: 2px solid var(--y2k-frame);
+  border-radius: 3px;
+  background: var(--y2k-panel);
+}
+#profiles_show .achievements .b-achievement:hover .border {
+  border-color: var(--y2k-bronze);
+}
+
+/* ---------- комментарии «Ленты» ---------- */
+.b-comment > .inner {
+  background: var(--y2k-panel-2);
+  border: 1px solid var(--y2k-frame);
+  border-radius: 3px;
+}
+.b-comment > .inner header img {
+  border-radius: 3px;
+  border: 1px solid var(--y2k-frame);
+}
+
+/* ---------- кнопки — глянцевые «табы» с градиентом ---------- */
+.b-link_button,
+.b-add_to_list .trigger,
+.b-add_to_list .option {
+  background: linear-gradient(180deg, #fdfdfd, #dbe1e8);
+  border: 1px solid var(--y2k-frame);
+  border-radius: 3px !important;   /* перебивает базовое 15px-скругление */
+  color: var(--y2k-navy);
+  font-weight: 700;
+  transition: background-color .2s ease, color .2s ease, border-color .2s ease;
+}
+.b-link_button::before,
+.b-add_to_list .trigger::before {
+  content: '» ';
+  color: var(--y2k-bronze);
+}
+.b-link_button:hover {
+  background: var(--y2k-navy);
+  border-color: #1d2a40;
+  color: #fff;
+}
+/* статусы списков: сохраняем смысловые цвета, но в y2k-стиле */
+.b-add_to_list.completed .trigger, .b-add_to_list.completed .option {
+  background: linear-gradient(180deg, #f0f7e0, #dbe9bd);
+  border-color: #c3d9a0;
+  color: #2f6b2f;
+  border-radius: 3px !important;
+}
+.b-add_to_list.watching .trigger, .b-add_to_list.rewatching .trigger, .b-add_to_list.watching .option, .b-add_to_list.rewatching .option {
+  background: linear-gradient(180deg, #e3efff, #c9dffa);
+  border-color: #a9c8ee;
+  color: #1d4f76;
+  border-radius: 3px !important;
+}
+.b-add_to_list.dropped .trigger, .b-add_to_list.dropped .option {
+  background: linear-gradient(180deg, #ffe9ea, #f7cfd2);
+  border-color: #efb0b5;
+  color: #b3353d;
+  border-radius: 3px !important;
+}
+.b-add_to_list.on_hold .trigger, .b-add_to_list.on_hold .option {
+  background: linear-gradient(180deg, #f0f1f3, #dfe2e7);
+  border-color: #c4cad2;
+  color: #5c6674;
+  border-radius: 3px !important;
+}
+.b-add_to_list.planned .trigger, .b-add_to_list.planned .option {
+  background: linear-gradient(180deg, #e3efff, #c9dffa);
+  border-color: #a9c8ee;
+  border-radius: 3px !important;
+}
+
+/* ---------- тултипы ---------- */
+.tooltip-inner {
+  background: var(--y2k-panel);
+  border: 1px solid var(--y2k-frame);
+  border-radius: 3px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, .22);
+  color: var(--y2k-ink);
+}
+
+/* ---------- скроллбар ---------- */
+body::-webkit-scrollbar-thumb {
+  background: var(--y2k-navy-2, #7d8a9e);
+  border-radius: 3px;
+}
+
+/* ---------- фидбек-кнопка ---------- */
+.b-feedback > .marker-positioner > .marker-text {
+  background: linear-gradient(180deg, var(--y2k-navy-hi), var(--y2k-navy));
+  border: 1px solid #1d2a40;
+  border-radius: 3px !important;   /* перебивает базовое 15px */
+  color: #fff;
+}
+
+/* ---------- адаптивность ---------- */
+@media (max-width: 768px) {
+  /* меню остаётся фиксированным: высота задаётся Shikimori
+     через --top-menu-height; лишь слегка поджимаем контент */
+  .l-page { margin-top: calc(var(--top-menu-height, 48px) + 8px); }
+
+  .headline, .midheadline, .subheadline {
+    font-size: 11px;
+    letter-spacing: .03em;
+    line-height: 1.8;
+  }
+  /* тоньше рамки, чтобы не съедать место на узком экране */
+  .profile-content > .block,
+  .profile-content > .cc-2.block,
+  .p-profiles-show .achievements {
+    outline-width: 2px;
+    outline-offset: -5px;
+    padding: 8px;
+  }
+  /* постеры без ховер-масштаба — на тач-экранах он не нужен */
+  .p-profiles-show .cc-favourites .c-column:hover {
+    transform: none !important;    /* отключаем базовый scale */
+    animation: none !important;    /* отключаем базовый pulse */
+  }
+}
+
+.p-profiles .profile-head {
+	background: var(--y2k-panel);
+    border: 1px solid var(--y2k-frame);
+    border-radius: 3px;
+    outline: 3px solid var(--y2k-panel);
+    outline-offset: -7px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, .18);
+    padding: 12px;
+}
+
+/* ================================================================
+   LG COMPONENT 01: FOUNDATION — shared site surfaces at every window width
+   Original functions are retained above this section.
+   ================================================================ */
+
+@media screen {
+  body {
+    --lg-canvas: #c8def4;
+    --lg-shell: rgba(247, 252, 255, 0.24);
+    --lg-edge: rgba(255, 255, 255, 0.62);
+    --lg-radius-shell: 28px;
+    --lg-shadow-shell: 0 18px 56px rgba(45, 85, 136, 0.12);
+
+    /* The supplied CSS sets body background with !important. */
+    background:
+      radial-gradient(ellipse 32rem 24rem at 12% 12%,
+        rgba(255, 255, 255, 0.78), transparent 68%) fixed no-repeat,
+      radial-gradient(ellipse 42rem 34rem at 96% 90%,
+        var(--lg-scene-ambient, rgba(112, 218, 225, 0.42)), transparent 72%) fixed no-repeat,
+      radial-gradient(ellipse 40rem 34rem at 0% 90%,
+        transparent 43%,
+        rgba(243, 253, 255, 0.88) 43.6%,
+        rgba(119, 183, 238, 0.48) 45.2%,
+        rgba(85, 155, 223, 0.28) 55%,
+        transparent 65%) fixed no-repeat,
+      radial-gradient(ellipse 50rem 39rem at 93% -12%,
+        rgba(245, 251, 255, 0.64) 30%,
+        var(--lg-scene-rim, rgba(145, 191, 239, 0.42)) 53%,
+        rgba(250, 253, 255, 0.92) 53.5%,
+        rgba(128, 179, 229, 0.26) 54.5%,
+        transparent 65%) fixed no-repeat,
+      linear-gradient(135deg,
+        var(--lg-scene-start, #d6e9fa) 0%, var(--lg-scene-middle, #bad5f1) 36%,
+        var(--lg-scene-soft, #dce5f5) 60%, var(--lg-scene-end, #c5e9ef) 100%)
+      var(--lg-canvas) fixed no-repeat !important;
+  }
+
+  body > .l-page {
+    /* No page-wide filter: fixed descendants keep their viewport anchor.
+       Component glass and blur will be added to individual surfaces. */
+    background: var(--lg-shell);
+    border-radius: var(--lg-radius-shell);
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.84),
+      inset 0 -1px 0 rgba(255, 255, 255, 0.18),
+      0 0 0 1px var(--lg-edge),
+      var(--lg-shadow-shell);
+  }
+}
+
+/* ================================================================
+   LG COMPONENT 02: PROFILE HEADER
+   ================================================================ */
+
+@media screen {
+  body.p-profiles .profile-head {
+    --lg-head-ink: #26445d;
+    --lg-head-muted: #4b6479;
+    --lg-head-radius: 24px;
+    --lg-head-blur: 14px;
+
+    min-height: 313px;
+    padding-top: 28px;
+    margin-bottom: 18px;
+    background:
+      linear-gradient(125deg, rgba(255, 255, 255, 0.50),
+        rgba(255, 255, 255, 0.08) 46%, rgba(117, 211, 228, 0.12)),
+      rgba(226, 242, 252, 0.88);
+    border: 1px solid rgba(255, 255, 255, 0.76);
+    border-radius: var(--lg-head-radius);
+    outline: none;
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.88),
+      inset 0 -1px 0 rgba(255, 255, 255, 0.24),
+      0 8px 24px rgba(48, 91, 137, 0.12);
+  }
+
+  body.p-profiles .profile-head .c-history {
+    margin-top: 0;
+    padding: 10px;
+    background: rgba(242, 250, 255, 0.48);
+    border: 1px solid rgba(255, 255, 255, 0.66);
+    border-radius: 16px;
+    color: var(--lg-head-ink);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.64);
+  }
+
+  body.p-profiles .profile-head .c-history .subheadline {
+    margin-bottom: 10px;
+    padding: 0;
+    background: transparent;
+    border: none;
+    color: var(--lg-head-ink);
+    font-size: 13px;
+    line-height: 1.5;
+    letter-spacing: normal;
+    text-shadow: none;
+    text-transform: none;
+  }
+
+  body.p-profiles .profile-head .c-history .subheadline > a {
+    color: inherit;
+  }
+
+  body.p-profiles .profile-head .c-history .subheadline::after {
+    content: none;
+  }
+
+  body.p-profiles .profile-head .c-history .entry .misc {
+    /* Base application.css sets both misc and date colors as important. */
+    color: var(--lg-head-muted) !important;
+  }
+
+  body.p-profiles .profile-head .c-brief header.head .notice {
+    color: var(--lg-head-muted);
+  }
+
+  body.p-profiles .profile-head .c-history a:focus-visible {
+    outline: 2px solid #235b88;
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+
+  @supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+    body.p-profiles .profile-head {
+      background:
+        linear-gradient(125deg, rgba(255, 255, 255, 0.50),
+          rgba(255, 255, 255, 0.08) 46%, rgba(117, 211, 228, 0.12)),
+        rgba(212, 235, 251, 0.32);
+      -webkit-backdrop-filter: blur(var(--lg-head-blur)) saturate(1.16);
+      backdrop-filter: blur(var(--lg-head-blur)) saturate(1.16);
+    }
+  }
+}
+
+/* ================================================================
+   LG COMPONENT 03: ANIME / MANGA STATISTICS
+   ================================================================ */
+@media screen {
+  body .c-lists-info .b-stats_bar {
+    --lg-stat-main: #528fb9;
+    --lg-stat-soft: #a3c9e2;
+    --lg-stat-deep: #365f81;
+    margin-bottom: 18px;
+  }
+
+  body .c-lists-info .manga {
+    --lg-stat-main: #9899c7;
+    --lg-stat-soft: #d4d3ed;
+    --lg-stat-deep: #63678f;
+    margin-bottom: 0;
+  }
+
+  body .c-lists-info .manga .title {
+    /* Imported theme forces the old brown heading color. */
+    color: #63678f !important;
+  }
+
+  body .c-lists-info .title {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--lg-head-ink);
+    font-size: 15px;
+    line-height: 20px;
+    font-weight: 700;
+  }
+
+  body .c-lists-info .b-stats_bar .bar {
+    display: flex;
+    height: 16px;
+    margin-bottom: 8px;
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.70), 0 2px 5px rgba(48, 91, 137, 0.10);
+  }
+
+  body .c-lists-info .b-stats_bar:is(.anime, .manga) .bar > :is(.first, .second, .third) {
+    height: 100%;
+    border-radius: 0;
+    color: transparent;
+    font-size: 0;
+    background: linear-gradient(to bottom, rgba(255, 255, 255, 0.42), transparent 55%, rgba(255, 255, 255, 0.12)), var(--lg-stat-segment);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.60), inset -1px 0 0 rgba(255, 255, 255, 0.35);
+  }
+
+  body .c-lists-info .first { --lg-stat-segment: var(--lg-stat-main); }
+  body .c-lists-info .second { --lg-stat-segment: var(--lg-stat-soft); }
+  body .c-lists-info .third { --lg-stat-segment: var(--lg-stat-deep); }
+
+  body .c-lists-info .stat_names {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    gap: 10px;
+    overflow-x: auto;
+    padding-bottom: 4px;
+    font-size: 12px;
+    line-height: 20px;
+  }
+
+  body .c-lists-info .stat_name > a {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    min-height: 30px;
+    padding: 5px 6px;
+    white-space: nowrap;
+    color: var(--lg-head-ink);
+    border-radius: 8px;
+    text-decoration: none;
+  }
+
+  body .c-lists-info .stat_name { flex: 0 0 auto; }
+
+  body .c-lists-info .b-stats_bar .stat_names .stat_name > a::before {
+    flex: 0 0 6px;
+    width: 6px;
+    height: 6px;
+    margin: 0;
+    background: var(--lg-stat-soft);
+  }
+
+  body .c-lists-info .b-stats_bar .stat_names [data-type="completed"] > a::before { background: var(--lg-stat-main); }
+  body .c-lists-info .b-stats_bar .stat_names [data-type="dropped"] > a::before { background: var(--lg-stat-deep); }
+
+  body .c-lists-info .size {
+    margin-left: 0;
+    padding-left: 0;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+  }
+
+  body .c-lists-info :is(.stat_name, .size)::after { content: none; }
+  body .c-lists-info .size::before { content: "-"; margin-right: 5px; }
+
+  body .c-lists-info .stat_name > a:hover { background: rgba(255, 255, 255, 0.42); }
+  body .c-lists-info a:focus-visible {
+    outline: 2px solid #235b88;
+    outline-offset: 2px;
+  }
+}
+
+/* Feedback control hidden by explicit user request. */
+.b-feedback { display: none; }
+
+/* LG COMPONENT 04: TOP MENU — shared site scope, original layout. */
+@media screen {
+  body:is(.p-mangas, .p-ranobe),
+  body.p-user_rates-index:has(.mylist a[href*="/list/manga"]),
+  body.p-animes_collection:has(.l-top_menu-v2 .menu-dropdown.main > :is(.icon-manga, .icon-ranobe)) {
+    --lg-menu-rgb: 223, 216, 244;
+    --lg-menu-popup-rgb: 244, 239, 253;
+    --lg-menu-ink: #535776;
+    --lg-menu-accent: #797ba9;
+  }
+  body .l-top_menu-v2 {
+    /* Supplied CSS marks the menu background-color as important. */
+    background-color: rgba(var(--lg-menu-rgb, 223, 239, 251), 0.94) !important;
+    /* Imported theme also forces its dark background-image. */
+    background-image: linear-gradient(110deg, rgba(255, 255, 255, 0.48), rgba(var(--lg-menu-rgb, 173, 216, 239), 0.16)) !important;
+    color: var(--lg-menu-ink, #26445d);
+    border-bottom-color: rgba(255, 255, 255, 0.74);
+    border-radius: 20px;
+    box-shadow: inset 0 -1px 0 rgba(255, 255, 255, 0.74), 0 3px 14px rgba(48, 91, 137, 0.12);
+  }
+
+  body .l-top_menu-v2 .logo-container .glyph { filter: brightness(0) opacity(0.65); }
+
+  body .l-top_menu-v2 .menu-dropdown.profile img { border-radius: 8px; }
+
+  body .l-top_menu-v2 :is(.menu-icon, .menu-dropdown > span, .menu-dropdown > span a, .logo-container) {
+    color: var(--lg-menu-ink, #26445d);
+    text-shadow: none;
+  }
+
+  body .l-top_menu-v2 .menu-dropdown .submenu {
+    max-width: calc(100vw - 16px);
+    box-sizing: border-box;
+    /* Legacy background-color!important includes menu-dropdown in its selector. */
+    background-color: rgba(var(--lg-menu-popup-rgb, 235, 246, 253), 0.98) !important;
+    background-image: none !important;
+    border-radius: 16px;
+    color: var(--lg-menu-ink, #26445d);
+    border: 1px solid rgba(255, 255, 255, 0.80);
+    box-shadow: 0 8px 24px rgba(48, 91, 137, 0.16);
+  }
+
+  body .l-top_menu-v2 .menu-dropdown .submenu a { color: var(--lg-menu-ink, #26445d); }
+  body .l-top_menu-v2 .menu-dropdown .submenu a:hover { background-color: rgba(255, 255, 255, 0.60); }
+  body .l-top_menu-v2 :is(.menu-icon, .menu-dropdown > span, .submenu a):hover { background-color: rgba(255, 255, 255, 0.44); }
+
+  body .l-top_menu-v2 .global-search input {
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.58);
+    border: 1px solid rgba(255, 255, 255, 0.85);
+    color: #26445d;
+    box-shadow: inset 0 1px 2px rgba(48, 91, 137, 0.06);
+  }
+
+  body .l-top_menu-v2 :is(a, input, .menu-dropdown > span):focus-visible {
+    outline: 2px solid var(--lg-menu-accent, #235b88);
+    outline-offset: -3px;
+  }
+
+  @supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+    body .l-top_menu-v2 {
+      background-color: rgba(var(--lg-menu-rgb, 223, 239, 251), 0.64) !important;
+      -webkit-backdrop-filter: blur(14px) saturate(1.12);
+      backdrop-filter: blur(14px) saturate(1.12);
+    }
+  }
+}
+
+/* LG COMPONENT 05: PROFILE IDENTITY AND ACTIONS */
+@media screen {
+  body.p-profiles .profile-head .c-brief .avatar > img {
+    border-color: rgba(255, 255, 255, 0.80);
+    box-shadow: 0 0 0 1px rgba(132, 190, 215, 0.38), 0 5px 16px rgba(48, 91, 137, 0.18);
+  }
+
+  body.p-profiles .profile-head header.head h1 {
+    color: #26445d;
+    text-shadow: none;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+  }
+
+  body.p-profiles .profile-head .c-brief .avatar .profile-actions {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    gap: 8px;
+    /* Match the preserved 7px left margin of the avatar image. */
+    margin-left: 7px;
+  }
+
+  body.p-profiles .profile-head .profile-actions > a {
+    display: grid;
+    place-items: center;
+    width: 32px;
+    height: 32px;
+    margin: 0;
+    color: #345b75;
+    border: 1px solid rgba(255, 255, 255, 0.72);
+    border-radius: 12px;
+    background: linear-gradient(145deg, rgba(255, 255, 255, 0.64), rgba(219, 242, 252, 0.20));
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.70), 0 2px 6px rgba(48, 91, 137, 0.08);
+    transition: transform 160ms ease, background-color 160ms ease;
+  }
+
+  body.p-profiles .profile-head .profile-actions > a:hover {
+    transform: translateY(-2px);
+    background-color: rgba(255, 255, 255, 0.60);
+  }
+
+  body.p-profiles .profile-head .profile-actions > a:active { transform: translateY(0); }
+  body.p-profiles .profile-head .profile-actions > a:focus-visible {
+    outline: 2px solid #235b88;
+    outline-offset: 3px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    body.p-profiles .profile-head .profile-actions > a { transition: none; }
+    body.p-profiles .profile-head .profile-actions > a:hover { transform: none; }
+  }
+}
+
+/* LG COMPONENT 06: COMPACT HISTORY — readable titles and link states. */
+@media screen {
+  body.p-profiles .profile-head .c-history { margin-bottom: 0; }
+
+  body.p-profiles .profile-head .c-history .entry > a {
+    display: flow-root;
+    padding: 1px;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: background-color 160ms ease;
+  }
+
+  body.p-profiles .profile-head .c-history .entry .image-name { height: auto; }
+
+  body.p-profiles .profile-head .c-history .entry .title {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    overflow: hidden;
+    height: auto;
+    max-height: 36px;
+    white-space: normal;
+    color: var(--lg-head-ink);
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 18px;
+  }
+
+  body.p-profiles .profile-head .c-history .entry .misc {
+    font-size: 12px;
+    line-height: 16px;
+  }
+
+  body.p-profiles .profile-head .c-history .entry > a:hover {
+    background-color: rgba(255, 255, 255, 0.40);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    body.p-profiles .profile-head .c-history .entry > a { transition: none; }
+  }
+}
+
+/* LG COMPONENT 07–09: ACTIVITY, FRIENDS AND CLUBS */
+@media screen {
+  #profiles_show .profile-content > .cc-2 {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(240px, 23%);
+    gap: 30px;
+    background: rgba(227, 242, 252, 0.26);
+    border-color: rgba(255, 255, 255, 0.70);
+    border-radius: 24px;
+    outline: none;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.72), 0 5px 18px rgba(48, 91, 137, 0.08);
+  }
+
+  #profiles_show .profile-content > .cc-2::before,
+  #profiles_show .profile-content > .cc-2::after { content: none; }
+
+  #profiles_show .profile-content > .cc-2 > .c-left {
+    display: flex;
+    grid-column: 1;
+    grid-row: 1;
+    float: none;
+    width: auto;
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+  }
+
+  #profiles_show .profile-content > .cc-2 > .c-right { display: contents; }
+
+  #profiles_show .profile-content > .cc-2 > .c-right > .cc-2a {
+    display: flex;
+    flex-direction: column;
+    grid-column: 2;
+    grid-row: 1;
+    gap: 16px;
+    width: auto;
+    min-width: 0;
+    margin: 0;
+    /* Shikimori's m30 utility forces a 30px bottom margin. */
+    margin-bottom: 0 !important;
+    overflow: visible;
+  }
+
+  #profiles_show .profile-content > .cc-2 > .c-right > .cc-2a::before,
+  #profiles_show .profile-content > .cc-2 > .c-right > .cc-2a::after { content: none; }
+
+  #profiles_show .profile-content .c-left > .activity {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    min-width: 0;
+  }
+
+  #profiles_show .profile-content .activity > .title { color: #26445d; }
+
+  #profiles_show .profile-content .activity > .graph {
+    margin-bottom: 0;
+  }
+
+  #profiles_show .profile-content .activity > .graph > .line { height: 100%; }
+
+  #profiles_show .profile-content .activity .graph .bar-container > .bar {
+    background: linear-gradient(165deg, rgba(183, 225, 245, 0.85), rgba(80, 145, 186, 0.78) 45%, rgba(61, 113, 156, 0.90));
+    border-radius: 7px 7px 4px 4px;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.65), inset 0 0 0 1px rgba(255, 255, 255, 0.28);
+  }
+
+  #profiles_show .profile-content .activity .x_label { color: #4b6479; }
+
+  #profiles_show .profile-content > .cc-2 > .c-right > .cc-2a > .c-column {
+    float: none;
+    width: 100%;
+    margin: 0;
+    padding: 12px;
+    background: rgba(240, 250, 255, 0.48);
+    border: 1px solid rgba(255, 255, 255, 0.74);
+    border-radius: 18px;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.76), 0 3px 12px rgba(48, 91, 137, 0.06);
+  }
+
+  #profiles_show .profile-content .c-right > .cc-2a > .c-column > .subheadline {
+    margin-bottom: 12px;
+    padding: 0;
+    color: #26445d;
+    background: none;
+    border: none;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 20px;
+    text-transform: none;
+    text-shadow: none;
+  }
+
+  #profiles_show .profile-content .c-right > .cc-2a .subheadline > a { color: inherit; }
+  #profiles_show .profile-content .c-right > .cc-2a .subheadline::after { content: none; }
+
+  #profiles_show .profile-content .cc-friends,
+  #profiles_show .profile-content .c-right > .cc-2a .b-clubs {
+    display: grid;
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+    overflow: visible;
+  }
+
+  #profiles_show .profile-content .cc-friends { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  #profiles_show .profile-content .c-right > .cc-2a .b-clubs { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+
+  #profiles_show .profile-content .cc-friends::before,
+  #profiles_show .profile-content .cc-friends::after,
+  #profiles_show .profile-content .c-right > .cc-2a .b-clubs::before,
+  #profiles_show .profile-content .c-right > .cc-2a .b-clubs::after { content: none; }
+
+  #profiles_show .profile-content .cc-friends > .b-user,
+  #profiles_show .profile-content .c-right > .cc-2a .b-clubs > .b-club {
+    float: none;
+    width: auto;
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+  }
+
+  #profiles_show .profile-content .cc-friends .avatar > img,
+  #profiles_show .profile-content .c-right > .cc-2a .b-clubs img {
+    display: block;
+    width: 36px;
+    height: 36px;
+    margin: 0 auto;
+    box-shadow: 0 2px 5px rgba(48, 91, 137, 0.12);
+    transition: transform 160ms ease;
+  }
+
+  #profiles_show .profile-content .cc-friends .avatar > img { border-radius: 50%; }
+  #profiles_show .profile-content .c-right > .cc-2a .b-clubs img { border-radius: 10px; object-fit: contain; }
+
+  #profiles_show .profile-content .cc-friends a:hover > img,
+  #profiles_show .profile-content .c-right > .cc-2a .b-clubs a:hover > img { transform: translateY(-2px); }
+
+  #profiles_show .profile-content .cc-friends a:focus-visible,
+  #profiles_show .profile-content .c-right > .cc-2a .b-clubs a:focus-visible {
+    outline: 2px solid #235b88;
+    outline-offset: 3px;
+    border-radius: 10px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    #profiles_show .profile-content .cc-friends a > img,
+    #profiles_show .profile-content .c-right > .cc-2a .b-clubs a > img { transition: none; transform: none; }
+  }
+}
+
+/* LG COMPONENT 10: FAVOURITES — preserve eight columns / two rows. */
+@media screen {
+  #profiles_show .profile-content > .cc-2 > .c-right > .block { overflow: visible; }
+
+  #profiles_show .profile-content > .cc-2 > .c-right > .block > .subheadline {
+    margin-bottom: 14px;
+    padding: 0;
+    background: none;
+    border: none;
+    color: #26445d;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 20px;
+    text-shadow: none;
+    text-transform: none;
+  }
+
+  #profiles_show .profile-content > .cc-2 > .c-right > .block > .subheadline > a { color: inherit; }
+  #profiles_show .profile-content > .cc-2 > .c-right > .block > .subheadline::after { content: none; }
+
+  #profiles_show .cc-favourites {
+    grid-template-columns: repeat(8, minmax(0, 1fr));
+    overflow: visible;
+  }
+
+  #profiles_show .cc-favourites::before,
+  #profiles_show .cc-favourites::after { content: none; }
+
+  #profiles_show .cc-favourites > .b-catalog_entry {
+    margin: 0;
+    border-radius: 14px;
+    transform: none;
+    animation: none;
+    box-shadow: none;
+    transition: transform 180ms ease;
+  }
+
+  #profiles_show .cc-favourites .cover {
+    position: relative;
+    border-radius: 14px;
+    box-shadow: 0 3px 10px rgba(48, 91, 137, 0.14);
+  }
+
+  #profiles_show .cc-favourites .image-cutter {
+    /* Supplied poster rules force a 3px radius with important. */
+    border-radius: 14px !important;
+    border: 1px solid rgba(255, 255, 255, 0.82);
+    box-shadow: none;
+  }
+
+  #profiles_show .cc-favourites .cover::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    pointer-events: none;
+    background: linear-gradient(130deg, rgba(255, 255, 255, 0.42), rgba(255, 255, 255, 0.05) 38%, transparent 58%);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.80);
+    opacity: 0;
+    transition: opacity 180ms ease;
+  }
+
+  #profiles_show .cc-favourites > .b-catalog_entry:is(:hover, :focus-within) {
+    z-index: 10;
+    transform: translateY(-3px) scale(1.175);
+    animation: none;
+    box-shadow: none;
+  }
+
+  #profiles_show .cc-favourites > .b-catalog_entry:is(:hover, :focus-within) .cover::after { opacity: 1; }
+  #profiles_show .cc-favourites > .b-catalog_entry:nth-child(8n + 1) { transform-origin: left center; }
+  #profiles_show .cc-favourites > .b-catalog_entry:nth-child(8n) { transform-origin: right center; }
+  #profiles_show .cc-favourites .cover:focus-visible {
+    outline: 2px solid #235b88;
+    outline-offset: 3px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    #profiles_show .cc-favourites > .b-catalog_entry,
+    #profiles_show .cc-favourites > .b-catalog_entry:is(:hover, :focus-within) { transform: none; transition: none; animation: none; }
+    #profiles_show .cc-favourites .cover::after { transition: none; }
+  }
+}
+
+/* LG COMPONENT 11: ACHIEVEMENTS — retain the imported slide layout. */
+@media screen {
+  #profiles_show .profile-content > .achievements {
+    --gap: 14px;
+    --br: 14px;
+    --color-background-active: rgba(233, 246, 254, 0.94);
+    --color-on-background-active: #26445d;
+    --color-background-inactive: rgba(236, 242, 248, 0.96);
+    --color-on-background-inactive: #526b80;
+    --color-surface-inactive: rgba(223, 236, 246, 0.70);
+    --color-on-surface-inactive: #526b80;
+    background: rgba(227, 242, 252, 0.26);
+    border: 1px solid rgba(255, 255, 255, 0.70);
+    border-radius: 24px;
+    outline: none;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.72), 0 5px 18px rgba(48, 91, 137, 0.08);
+  }
+
+  #profiles_show .achievements > .subheadline {
+    margin-bottom: 16px;
+    padding: 0;
+    background: none;
+    border: none;
+    color: #26445d;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 20px;
+    text-shadow: none;
+    text-transform: none;
+  }
+
+  #profiles_show .achievements > .subheadline > a { color: inherit; }
+  #profiles_show .achievements > .subheadline::after { content: none; }
+
+  #profiles_show .achievements > .cc-2 > .c-column {
+    border-radius: var(--br);
+    background: rgba(240, 250, 255, 0.30);
+    box-shadow: 0 3px 10px rgba(48, 91, 137, 0.12);
+  }
+
+  #profiles_show .achievements > .cc-2 > .c-column .header {
+    padding: 7px 10px;
+    line-height: 18px;
+    border-top: 1px solid rgba(255, 255, 255, 0.70);
+    text-shadow: none;
+    transition: background-color 160ms ease;
+  }
+
+  #profiles_show .achievements > .cc-2 > .c-column .header .title {
+    font-size: 13px;
+    font-weight: 600;
+  }
+
+  #profiles_show .achievements .b-achievement .border {
+    border-width: 1px;
+    border-style: solid;
+    border-radius: var(--br);
+    background: transparent;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.60);
+  }
+
+  #profiles_show .achievements .b-achievement {
+    border-radius: var(--br);
+  }
+
+  #profiles_show .achievements .b-achievement::before,
+  #profiles_show .achievements .b-achievement::after,
+  #profiles_show .achievements .cc-franchises .b-badge::before,
+  #profiles_show .achievements .cc-franchises .b-badge::after {
+    padding: 4px 6px;
+    margin: 6px;
+    border: 1px solid rgba(255, 255, 255, 0.64);
+    border-radius: 8px;
+    font-size: 11px;
+    line-height: 15px;
+    pointer-events: none;
+    transition: opacity 160ms ease;
+  }
+
+  #profiles_show .achievements .b-achievement::before,
+  #profiles_show .achievements .cc-franchises .b-badge::before { max-width: calc(100% - 56px); }
+
+  #profiles_show .achievements .b-achievement:focus-within::before,
+  #profiles_show .achievements .b-achievement:focus-within::after,
+  #profiles_show .achievements .cc-franchises .b-badge:focus-visible::before,
+  #profiles_show .achievements .cc-franchises .b-badge:focus-visible::after { opacity: 1; }
+
+  #profiles_show .achievements .cc-2:focus-within .b-achievement,
+  #profiles_show .achievements .cc-2:focus-within .b-badge { animation-play-state: paused; }
+
+  #profiles_show .achievements a:focus-visible {
+    outline: 2px solid #235b88;
+    outline-offset: -3px;
+    border-radius: 8px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    #profiles_show .achievements .b-achievement,
+    #profiles_show .achievements .b-badge { animation: none; }
+    #profiles_show .achievements .b-achievement::before,
+    #profiles_show .achievements .b-achievement::after,
+    #profiles_show .achievements .cc-franchises .b-badge::before,
+    #profiles_show .achievements .cc-franchises .b-badge::after,
+    #profiles_show .achievements > .cc-2 > .c-column .header { transition: none; }
+  }
+}
+
+/* LG COMPONENT 12: FEED AND SHARED COMMENT CARDS */
+@media screen {
+  #profiles_show .profile-content > .block:has(.b-comments) {
+    background: rgba(227, 242, 252, 0.26);
+    border: 1px solid rgba(255, 255, 255, 0.70);
+    border-radius: 24px;
+    outline: none;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.72), 0 5px 18px rgba(48, 91, 137, 0.08);
+  }
+
+  #profiles_show .profile-content > .block:has(.b-comments) > .subheadline,
+  body .editor-container:has(> form.new_comment) > .subheadline {
+    margin-bottom: 16px;
+    padding: 0 6px;
+    background: none;
+    border: none;
+    color: #26445d;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 20px;
+    text-shadow: none;
+    text-transform: none;
+  }
+
+  #profiles_show .profile-content > .block:has(.b-comments) > .subheadline::after,
+  body .editor-container:has(> form.new_comment) > .subheadline::after { content: none; }
+
+  body .b-comment {
+    margin-bottom: 12px;
+    border-top: none;
+  }
+
+  body .b-comment > .inner {
+    min-height: 74px;
+    padding: 12px;
+    background: rgba(247, 252, 255, 0.64);
+    border: 1px solid rgba(255, 255, 255, 0.78);
+    border-radius: 18px;
+    color: #26445d;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.78), 0 2px 8px rgba(48, 91, 137, 0.05);
+  }
+
+  body .b-comment > .inner header { margin-bottom: 6px; }
+  body .b-comment > .inner header img {
+    margin: 2px 12px 8px 0;
+    border: 1px solid rgba(255, 255, 255, 0.82);
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(48, 91, 137, 0.10);
+  }
+
+  body .b-comment > .inner header .name-date { margin-left: 60px; line-height: 18px; }
+  body .b-comment > .inner header .name { color: #2b6489; font-weight: 600; }
+  body .b-comment > .inner header .time { color: #526b80; font-size: 11px; }
+
+  body .b-comment > .inner .body {
+    margin-left: 60px;
+    font-size: 13px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+  }
+
+  body .b-comment > .inner .buttons { color: #526b80; }
+  body .b-comment > .inner .buttons .main-controls > span:hover { color: #235b88; }
+  body .b-comment > .inner a:focus-visible { outline: 2px solid #235b88; outline-offset: 2px; border-radius: 4px; }
+}
+
+/* LG COMPONENT 13: SHARED COMMENT EDITOR — no content or HTML changes. */
+@media screen {
+  body .b-shiki_editor-v2 {
+    padding: 14px;
+    background: rgba(240, 250, 255, 0.64);
+    border: 1px solid rgba(255, 255, 255, 0.82);
+    border-radius: 20px;
+    color: #26445d;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.80);
+  }
+
+  body .b-shiki_editor-v2 .vue-node .menubar {
+    margin-bottom: 12px;
+    padding: 0 0 10px;
+    background: transparent;
+    border-bottom: 1px solid rgba(126, 174, 201, 0.22);
+  }
+
+  body .b-shiki_editor-v2 .vue-node .icons { flex-wrap: wrap; gap: 6px; color: #345b75; }
+  body .b-shiki_editor-v2 .vue-node .menu_group { gap: 2px; padding: 2px 0; }
+  body .b-shiki_editor-v2 .vue-node .icon {
+    min-height: 28px;
+    padding: 3px 6px;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    color: #345b75;
+  }
+
+  body .b-shiki_editor-v2 .vue-node .icon:not(.is-disabled):hover { background: rgba(255, 255, 255, 0.72); border-color: rgba(255, 255, 255, 0.86); }
+  body .b-shiki_editor-v2 .vue-node .icon.is-active { background: rgba(124, 190, 222, 0.25); border-color: rgba(103, 165, 200, 0.42); }
+  body .b-shiki_editor-v2 .vue-node .icon:is(:disabled, .is-disabled) { opacity: 0.42; }
+
+  body .b-shiki_editor-v2 .ProseMirror,
+  body .b-shiki_editor-v2 .vue-node .preview {
+    min-height: 160px;
+    max-height: 480px;
+    padding: 12px;
+    overflow: auto;
+    background: rgba(255, 255, 255, 0.66);
+    border: 1px solid rgba(145, 186, 211, 0.48);
+    border-radius: 12px;
+    color: #26445d;
+    font: 13px/1.6 Verdana, Tahoma, sans-serif;
+    overflow-wrap: anywhere;
+  }
+
+  body .b-shiki_editor-v2 .ProseMirror:focus { outline: 2px solid #4083ae; outline-offset: 1px; }
+  body .b-shiki_editor-v2 .is-source .ProseMirror { font-family: Consolas, monospace; }
+  body .b-shiki_editor-v2 footer { gap: 12px; align-items: center; flex-wrap: wrap; margin-top: 14px; }
+  body .b-shiki_editor-v2 footer .hide { color: #526b80; }
+
+  body .b-shiki_editor-v2 input[type="submit"] {
+    min-height: 36px;
+    padding: 6px 16px;
+    background: linear-gradient(145deg, #3a789e, #356f98);
+    border: 1px solid rgba(255, 255, 255, 0.76);
+    border-radius: 12px;
+    color: #fff;
+    font-size: 13px;
+    font-weight: 600;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.32), 0 2px 6px rgba(48, 91, 137, 0.12);
+  }
+
+  body .b-shiki_editor-v2 input[type="submit"]:hover { background: linear-gradient(145deg, #326f96, #2d6289); color: #fff; }
+  body .b-shiki_editor-v2 input[type="submit"]:disabled { opacity: 0.55; }
+  body .b-shiki_editor-v2 :is(button, input, a):focus-visible { outline: 2px solid #235b88; outline-offset: 2px; }
+  /* The native toolbar clips overflow; draw its focus ring inside. */
+  body .b-shiki_editor-v2 .vue-node .icon:focus-visible { outline-offset: -2px; }
+
+  @media (prefers-reduced-motion: reduce) {
+    body .b-shiki_editor-v2 .vue-node .icon,
+    body .b-shiki_editor-v2 input[type="submit"] { transition: none; }
+  }
+}
+
+/* LG COMPONENT 14: SHARED LINK COLORS AND TEXT-LINK FEEDBACK */
+@media screen {
+  body {
+    --link-color: #2b6489;
+    --link-hover-color: #1f6d78;
+    --link-active-color: #215a70;
+    --link-border-color: rgba(43, 100, 137, 0.30);
+    --link-border-hover-color: rgba(31, 109, 120, 0.48);
+    --link-border-active-color: rgba(33, 90, 112, 0.48);
+  }
+
+  body .c-lists-info .b-stats_bar .stat_names .stat_name > a:is(:hover, :focus-visible) {
+    color: var(--link-hover-color);
+    background: rgba(239, 252, 255, 0.78);
+    box-shadow: inset 0 0 0 1px rgba(102, 167, 193, 0.28);
+    text-decoration: underline;
+    text-decoration-color: rgba(31, 109, 120, 0.48);
+    text-underline-offset: 3px;
+    text-decoration-thickness: 1px;
+  }
+
+  body .l-page a[href]:focus-visible { outline: 2px solid #235b88; outline-offset: 3px; border-radius: 4px; }
+}
+
+/* LG COMPONENT 15: ANIME / MANGA LIST NAVIGATION, HEADINGS AND SEARCH */
+@media screen {
+  body.p-user_rates-index {
+    --lg-list-accent: #3b7da4;
+    --lg-list-accent-ink: #255e82;
+    --lg-list-tint: rgba(132, 197, 225, 0.28);
+  }
+
+  body.p-user_rates-index:has(.mylist a[href*="/list/manga"]) {
+    --lg-list-accent: #8589b8;
+    --lg-list-accent-ink: #575b83;
+    --lg-list-tint: rgba(181, 181, 224, 0.30);
+  }
+
+  #user_rates_index .l-content {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    min-width: 0;
+  }
+
+  #user_rates_index .l-content > .mylist {
+    grid-column: 1 / -1;
+    grid-row: 1;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 6px;
+    margin-bottom: 14px;
+    padding: 0;
+  }
+
+  #user_rates_index .mylist > a.b-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 32px;
+    padding: 5px 9px;
+    border: 1px solid rgba(255, 255, 255, 0.74);
+    border-radius: 11px;
+    color: #345b75;
+    background: rgba(243, 251, 255, 0.42);
+    font-size: 12px;
+    line-height: 20px;
+    white-space: nowrap;
+    text-decoration: none;
+    transition: background-color 140ms ease, color 140ms ease, border-color 140ms ease;
+  }
+
+  #user_rates_index .mylist > a::after { content: none; }
+  #user_rates_index .mylist > a[data-id="planned"] { order: 1; }
+  #user_rates_index .mylist > a[data-id="completed"] { order: 2; }
+  #user_rates_index .mylist > a[data-id="watching"] { order: 3; }
+  #user_rates_index .mylist > a[data-id="on_hold"] { order: 4; }
+  #user_rates_index .mylist > a[data-id="dropped"] { order: 5; }
+  #user_rates_index .mylist > a[data-id="rewatching"] { order: 6; }
+  #user_rates_index .mylist > a > span {
+    padding: 0 5px;
+    border-radius: 6px;
+    background: rgba(255, 255, 255, 0.52);
+    font-variant-numeric: tabular-nums;
+  }
+  #user_rates_index .mylist > a > span::before,
+  #user_rates_index .mylist > a > span::after { content: none; }
+  #user_rates_index .mylist > a:hover { color: var(--lg-list-accent-ink); background: rgba(248, 253, 255, 0.82); text-decoration: none; }
+  #user_rates_index .mylist > a.b-link:visited { color: #345b75; border-color: rgba(255, 255, 255, 0.74); }
+  #user_rates_index .mylist > a.selected {
+    color: var(--lg-list-accent-ink);
+    background: var(--lg-list-tint);
+    border-color: rgba(118, 165, 193, 0.48);
+    box-shadow: inset 0 -2px 0 var(--lg-list-accent), inset 0 1px 0 rgba(255, 255, 255, 0.78);
+    font-weight: 600;
+  }
+  #user_rates_index .mylist > a.selected:is(:visited, :hover, :focus-visible) { color: var(--lg-list-accent-ink); border-color: rgba(118, 165, 193, 0.48); }
+
+  #user_rates_index .l-content > .subheadline {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    margin-bottom: 14px;
+    padding: 10px 84px 10px 14px;
+    background: linear-gradient(115deg, rgba(255, 255, 255, 0.46), rgba(255, 255, 255, 0.06)), rgba(231, 246, 255, 0.54);
+    border: 1px solid rgba(255, 255, 255, 0.78);
+    border-radius: 16px;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.80), 0 3px 10px rgba(48, 91, 137, 0.07);
+    color: #26445d;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 20px;
+    letter-spacing: normal;
+    text-shadow: none;
+    text-transform: none;
+    transition: none;
+  }
+
+  #user_rates_index .l-content > .subheadline-buttons {
+    grid-column: 2;
+    grid-row: 2;
+    align-self: start;
+    position: static;
+    z-index: 1;
+    margin: 0;
+    padding: 7px 10px 0;
+  }
+  #user_rates_index .b-list_switchers { display: flex; gap: 4px; }
+  #user_rates_index .b-list_switchers .switcher {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 28px;
+    min-height: 28px;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    color: #526b80;
+  }
+  #user_rates_index .b-list_switchers .switcher.selected { color: var(--lg-list-accent-ink); background: var(--lg-list-tint); border-color: rgba(118, 165, 193, 0.32); }
+
+  #user_rates_index .l-content > .b-collection_search { grid-column: 1 / -1; grid-row: 3; margin-bottom: 24px; }
+  #user_rates_index .b-collection_search .field { margin-bottom: 0; }
+  #user_rates_index .b-collection_search input {
+    width: 100%;
+    height: 44px;
+    padding: 10px 42px 10px 14px;
+    background: rgba(248, 253, 255, 0.66);
+    border: 1px solid rgba(255, 255, 255, 0.84);
+    border-radius: 14px;
+    color: #26445d;
+    box-shadow: inset 0 1px 2px rgba(48, 91, 137, 0.04);
+    font-size: 13px;
+    line-height: 20px;
+  }
+  #user_rates_index .b-collection_search input::placeholder { color: #526b80; }
+  #user_rates_index .b-collection_search input:focus { outline: 2px solid var(--lg-list-accent); outline-offset: 1px; }
+
+  #user_rates_index .l-content > .list-groups { grid-column: 1 / -1; grid-row: 4; min-width: 0; }
+  #user_rates_index .list-groups > header { position: relative; }
+  #user_rates_index .list-groups > header > .subheadline {
+    margin-bottom: 10px;
+    padding: 9px 180px 9px 12px;
+    background: rgba(238, 248, 255, 0.50);
+    border: 1px solid rgba(255, 255, 255, 0.68);
+    border-radius: 12px;
+    color: #26445d;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 20px;
+    letter-spacing: normal;
+    text-shadow: none;
+    text-transform: none;
+    transition: none;
+  }
+  #user_rates_index .l-content > .subheadline::after,
+  #user_rates_index .list-groups > header > .subheadline::after { content: none; }
+  #user_rates_index .list-groups > header > .collapse {
+    top: 0;
+    right: 0;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    height: 40px;
+    margin: 0;
+    padding: 0 12px;
+    color: #526b80;
+    font-size: 11px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    #user_rates_index .mylist > a.b-link { transition: none; }
+  }
+}
+
+/* LG COMPONENT 16: ANIME DETAIL SECTION HEADINGS.
+   Class selector includes spacing variants m5 / m8 without removing their margins. */
+@media screen {
+  body.p-animes-show .subheadline {
+    padding: 8px 12px;
+    background: linear-gradient(115deg, rgba(255, 255, 255, 0.46), rgba(255, 255, 255, 0.06)), rgba(231, 246, 255, 0.54);
+    border: 1px solid rgba(255, 255, 255, 0.78);
+    border-radius: 12px;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.80), 0 3px 10px rgba(48, 91, 137, 0.07);
+    color: #26445d;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 20px;
+    letter-spacing: normal;
+    text-transform: none;
+    text-shadow: none;
+    transition: none;
+  }
+  body.p-animes-show .subheadline::after { content: none; }
+  body.p-animes-show .subheadline > a { color: inherit; }
+  body.p-animes-show .subheadline > a:is(:hover, :focus-visible) { color: var(--link-hover-color); text-decoration: underline; text-underline-offset: 3px; }
+  body.p-animes-show .c-column > .b-options-floated.mobile-phone {
+    position: static;
+    float: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 8px;
+    margin: 0 0 8px;
+    padding: 0;
+  }
+}
+
+/* Compact windows keep the same surfaces; only the layout adapts. */
+@media screen and (max-width: 767px) {
+  body > .l-page { border-radius: 20px; }
+  body.p-profiles .profile-head { min-height: 0; padding-top: 16px; }
+  #profiles_show .profile-content > .cc-2 { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  #profiles_show .profile-content > .cc-2 > .c-right > .cc-2a { grid-column: 1; grid-row: 2; }
+  #profiles_show .profile-content .activity > .graph { flex: none; height: 160px; }
+  #profiles_show .cc-favourites { gap: 12px 6px; }
+  #user_rates_index .list-groups > header > .subheadline { padding-right: 12px; }
+  #user_rates_index .list-groups > header > .collapse { position: static; height: auto; padding: 0 4px 8px; justify-content: flex-end; }
+}
+
+/* LG COMPONENT 17: SHARED TITLE ACTIONS AND PERSONAL LIST CONTROLS.
+   Manga and ranobe also carry p-animes-show in the native DOM. */
+@media screen {
+  body.p-animes-show {
+    --lg-entry-accent: #487f9f;
+    --lg-entry-ink: #285775;
+    --lg-entry-tint: rgba(153, 205, 230, 0.24);
+    --lg-entry-edge: rgba(255, 255, 255, 0.78);
+    --lg-entry-duration: 160ms;
+  }
+  body:is(.p-mangas-show, .p-ranobe-show) {
+    --lg-entry-accent: #8589b8;
+    --lg-entry-ink: #575b83;
+    --lg-entry-tint: rgba(181, 181, 224, 0.24);
+  }
+
+  body.p-animes-show .b-subposter-actions { gap: 6px; justify-content: center; }
+  body.p-animes-show .b-subposter-action {
+    border: 1px solid var(--lg-entry-edge);
+    border-radius: 11px;
+    background: rgba(246, 252, 255, 0.58);
+    color: #345b75;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.86), 0 2px 6px rgba(48, 91, 137, 0.08);
+    transition: transform var(--lg-entry-duration) ease, background-color var(--lg-entry-duration) ease;
+  }
+  body.p-animes-show .b-subposter-action:is(:hover, :focus-visible) { background: rgba(255, 255, 255, 0.88); color: var(--link-hover-color); transform: translateY(-2px); }
+  body.p-animes-show .b-subposter-action.fav-remove { color: var(--lg-entry-ink); background: var(--lg-entry-tint); }
+  body.p-animes-show .b-db_entry-poster { border: 1px solid var(--lg-entry-edge); border-radius: 16px; overflow: hidden; box-shadow: 0 5px 16px rgba(48, 91, 137, 0.13); }
+  body.p-animes-show .b-db_entry-poster img { border-radius: 15px; }
+
+  body.p-animes-show .c-image > .b-user_rate {
+    border: 1px solid var(--lg-entry-edge);
+    border-radius: 16px;
+  }
+  body.p-animes-show .b-add_to_list { min-width: 0; --lg-status-ink: var(--lg-entry-ink); --lg-status-tint: var(--lg-entry-tint); }
+  body.p-animes-show .b-add_to_list.completed { --lg-status-ink: #346a59; --lg-status-tint: rgba(151, 209, 186, 0.27); }
+  body.p-animes-show .b-add_to_list:is(.watching, .rewatching) { --lg-status-ink: #256a76; --lg-status-tint: rgba(128, 211, 219, 0.26); }
+  body.p-animes-show .b-add_to_list.on_hold { --lg-status-ink: #58677d; --lg-status-tint: rgba(180, 192, 211, 0.27); }
+  body.p-animes-show .b-add_to_list.dropped { --lg-status-ink: #954e64; --lg-status-tint: rgba(226, 173, 190, 0.27); }
+  body.p-animes-show .b-add_to_list :is(.trigger, .option) {
+    max-width: none;
+    padding: 5px 8px;
+    border: 1px solid var(--lg-entry-edge);
+    /* Legacy status rules force radius:3px!important. */
+    border-radius: 11px !important;
+    background: linear-gradient(120deg, rgba(255, 255, 255, 0.58), rgba(255, 255, 255, 0.10)), var(--lg-status-tint);
+    color: var(--lg-status-ink);
+    font-size: 13px;
+    line-height: 30px;
+    text-shadow: none;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.78);
+    transition: background-color var(--lg-entry-duration) ease;
+  }
+  body.p-animes-show .b-add_to_list .trigger::before { content: none; }
+  body.p-animes-show .b-add_to_list .trigger .text.add-trigger { font-size: 12px; }
+  body.p-animes-show .b-add_to_list .trigger .plus::before { width: 20px; margin-right: 4px; }
+  body.p-animes-show .b-add_to_list .trigger-arrow,
+  body.p-animes-show .b-add_to_list .edit { color: inherit; }
+  body.p-animes-show .b-add_to_list .trigger:hover { background-color: rgba(255, 255, 255, 0.58); }
+  body.p-animes-show .b-add_to_list .expanded-options .option { margin-top: 4px; padding: 4px 8px; line-height: 24px; background: rgba(243, 250, 255, 0.94); }
+  body.p-animes-show .b-add_to_list .expanded-options .option:hover { background: rgba(255, 255, 255, 0.98); }
+  body.p-animes-show .b-add_to_list .expanded-options .remove-trigger .text { color: #954e64; }
+  body.p-animes-show .c-image .rate-show {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 10px 8px;
+    padding-top: 6px;
+    color: #345b75;
+  }
+  body.p-animes-show .c-image .rate-show .episodes { grid-area: 1 / 1; margin: 0; }
+  body.p-animes-show .c-image .rate-show .rate-number { grid-area: 1 / 2; float: none; margin: 0; }
+  body.p-animes-show .c-image .rate-show .b-rate {
+    grid-column: 1 / -1;
+    align-items: flex-start;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    margin: 0;
+  }
+  body.p-animes-show .c-image .rate-show .stars-container { flex: 0 0 auto; margin-top: 3px; line-height: 1; }
+  body.p-animes-show .c-image .rate-show .stars { line-height: 1; }
+  body.p-animes-show .c-image .rate-show .text-score {
+    flex: 1 1 0;
+    min-width: 0;
+    margin: 0 0 0 8px;
+    text-align: center;
+  }
+  body.p-animes-show .c-image .rate-show .score-value { line-height: 28px; }
+  body.p-animes-show .c-image .rate-show .score-notice { margin: 2px 0 0; line-height: 14px; white-space: normal; }
+  @media (max-width: 1100px) {
+    body.p-animes-show .c-image .rate-show .b-rate .stars { font-size: 18px; }
+    body.p-animes-show .c-image .rate-show .stars-container { margin-top: 5px; }
+  }
+  body.p-animes-show .b-rate .stars.score { color: var(--lg-entry-accent); }
+  body.p-animes-show .b-rate .stars.hover { color: #378a98; }
+  body.p-animes-show .b-rate .stars.background { color: rgba(78, 112, 147, 0.22); }
+  body.p-animes-show .b-rate .score-value { color: #26445d; font-variant-numeric: tabular-nums; }
+  body.p-animes-show .b-rate .score-notice { color: #526b80; }
+  body.p-animes-show .c-image .rate-edit { color: #26445d; }
+  body.p-animes-show .c-image .rate-edit .b-input > label { color: #526b80; font-size: 12px; line-height: 18px; }
+  body.p-animes-show .c-image .rate-edit :is(select, input[type="number"], textarea) {
+    max-width: 100%;
+    min-height: 34px;
+    padding: 6px 8px;
+    border: 1px solid rgba(123, 163, 191, 0.40);
+    border-radius: 9px;
+    background: rgba(255, 255, 255, 0.78);
+    color: #26445d;
+    font: inherit;
+  }
+  body.p-animes-show .c-image .rate-edit :is(select, input, textarea):focus-visible { outline: 2px solid var(--lg-entry-accent); outline-offset: 2px; }
+  body.p-animes-show .c-image .rate-edit .buttons { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  body.p-animes-show .c-image .rate-edit .buttons input[type="submit"] { padding: 7px 12px; border: 1px solid var(--lg-entry-edge); border-radius: 10px; color: #fff; background: #3f7396; }
+  body.p-animes-show .c-image .rate-edit .remove { color: #954e64; }
+
+  @media (prefers-reduced-motion: reduce) {
+    body.p-animes-show .b-subposter-action { transition: none; transform: none; }
+    body.p-animes-show .b-add_to_list :is(.trigger, .option, .expanded-options) { transition: none; }
+  }
+}
+
+/* LG COMPONENT 18: TITLE INFORMATION, RATINGS AND SECTION NAVIGATION. */
+@media screen {
+  body.p-animes-show .b-link_button {
+    padding: 7px 12px;
+    border: 1px solid var(--lg-entry-edge);
+    border-radius: 11px !important;
+    background: rgba(242, 250, 255, 0.64);
+    color: var(--lg-entry-ink);
+    font-weight: 600;
+    text-shadow: none;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.80), 0 2px 8px rgba(48, 91, 137, 0.07);
+    transition: background-color var(--lg-entry-duration) ease;
+  }
+  body.p-animes-show .b-link_button::before { content: none; }
+  body.p-animes-show .b-link_button:is(:hover, :focus-visible) { color: var(--link-hover-color); background: rgba(255, 255, 255, 0.90); border-color: var(--lg-entry-edge); }
+  body.p-animes-show .b-watch_banner {
+    border: 1px solid var(--lg-entry-edge);
+    border-radius: 16px;
+    background: linear-gradient(120deg, rgba(255, 255, 255, 0.58), rgba(255, 255, 255, 0.10)), var(--lg-entry-tint);
+    color: #26445d;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.88), 0 4px 14px rgba(48, 91, 137, 0.10);
+    transition: transform var(--lg-entry-duration) ease, background-color var(--lg-entry-duration) ease;
+  }
+  body.p-animes-show .b-watch_banner:is(:hover, :focus-visible) { background-color: rgba(255, 255, 255, 0.62); color: var(--lg-entry-ink); }
+  body.p-animes-show :is(.b-watch_banner__title, .b-watch_banner__subtitle, .b-watch_banner__arrow) { color: inherit; }
+  body.p-animes-show .b-watch_banner__icon { background: rgba(255, 255, 255, 0.52); color: var(--lg-entry-ink); }
+  body.p-animes-show .b-watch_banner__icon .play { border-left-color: var(--lg-entry-ink); }
+  body.p-animes-show .b-watch_banner:hover { filter: none; box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.88), 0 6px 16px rgba(48, 91, 137, 0.14); }
+
+  body.p-animes-show .b-entry-info { color: #26445d; font-size: 13px; line-height: 1.65; }
+  body.p-animes-show .b-entry-info .key { color: #526b80; font-weight: 600; }
+  body.p-animes-show .b-entry-info .value { color: #26445d; }
+  body.p-animes-show .b-entry-info .b-tag {
+    margin: 2px 5px 2px 0;
+    padding: 1px 6px;
+    border: 1px solid rgba(255, 255, 255, 0.60);
+    border-radius: 7px;
+    background-color: rgba(246, 252, 255, 0.38);
+    color: var(--lg-entry-ink);
+    line-height: 20px;
+  }
+  body.p-animes-show .b-entry-info a.b-tag:is(:hover, :focus-visible) { color: var(--link-hover-color); background-color: rgba(255, 255, 255, 0.78); }
+  body.p-animes-show .b-entry-info .other-names > span { padding: 1px 7px; border-radius: 6px; background: rgba(255, 255, 255, 0.64); color: var(--lg-entry-ink); }
+  body.p-animes-show .c-description { color: #26445d; font-size: 13px; line-height: 1.7; }
+  body.p-animes-show .scores {
+    border: 1px solid rgba(255, 255, 255, 0.56);
+    border-radius: 14px;
+  }
+  body.p-animes-show .scores .b-rate { flex-wrap: wrap; gap: 8px 0; }
+  body.p-animes-show .scores .b-mal_score { margin-top: 10px; color: #526b80; }
+
+  body.p-animes-show :is(#rates_scores_stats, #rates_statuses_stats) .line {
+    display: grid;
+    grid-template-columns: 24px minmax(0, 1fr);
+    align-items: center;
+    gap: 8px;
+    height: 20px;
+    margin-bottom: 4px;
+  }
+  body.p-animes-show #rates_statuses_stats .line { grid-template-columns: 92px minmax(0, 1fr); }
+  body.p-animes-show :is(#rates_scores_stats, #rates_statuses_stats) .x_label {
+    position: static;
+    width: auto;
+    margin: 0;
+    color: #526b80;
+    font-size: 11px;
+    line-height: 16px;
+    text-align: left;
+  }
+  body.p-animes-show :is(#rates_scores_stats, #rates_statuses_stats) .bar-container { width: auto; height: 14px; margin: 0; }
+  body.p-animes-show :is(#rates_scores_stats, #rates_statuses_stats) .bar-container > .bar {
+    height: 14px;
+    border-radius: 7px;
+    background: linear-gradient(to bottom, rgba(255, 255, 255, 0.04), transparent 65%), #3f7396;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.58);
+  }
+  body:is(.p-mangas-show, .p-ranobe-show) :is(#rates_scores_stats, #rates_statuses_stats) .bar-container > .bar { background-color: #686c9c; }
+  body.p-animes-show :is(#rates_scores_stats, #rates_statuses_stats) .value { color: #fff; font-size: 10px; line-height: 14px; }
+
+  body.p-animes-show .b-reviews_navigation .navigation-node {
+    min-height: 36px;
+    padding: 6px 8px;
+    border: 1px solid rgba(255, 255, 255, 0.68);
+    border-radius: 10px;
+    background: rgba(245, 251, 255, 0.48);
+    color: #345b75;
+    font-size: 11px;
+    text-shadow: none;
+  }
+  body.p-animes-show .b-reviews_navigation .navigation-node.is-active { background: var(--lg-entry-tint); color: var(--lg-entry-ink); box-shadow: inset 0 -2px 0 var(--lg-entry-accent); }
+  body.p-animes-show .b-reviews_navigation .navigation-node-positive { color: #346a59; }
+  body.p-animes-show .b-reviews_navigation .navigation-node-negative { color: #954e64; }
+  body.p-animes-show .b-reviews_navigation .navigation-node:is(:hover, :focus-visible) { background-color: rgba(255, 255, 255, 0.84); }
+
+  @media (prefers-reduced-motion: reduce) {
+    body.p-animes-show :is(.b-link_button, .b-watch_banner) { transition: none; transform: none; }
+    body.p-animes-show .b-watch_banner::before,
+    body.p-animes-show :is(.b-watch_banner__arrow, .b-user_rate) { transition: none; }
+  }
+}
+
+/* LG COMPONENT 19: RELATED TITLES, STAFF, CHARACTERS AND MEDIA.
+   Light frames instead of another layer of blurred containers. */
+@media screen {
+  body.p-animes-show .l-content .b-db_entry-variant-list_item {
+    margin-bottom: 10px;
+    padding: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.54);
+    border-radius: 13px;
+    background: rgba(245, 251, 255, 0.28);
+  }
+  body.p-animes-show .l-content .b-db_entry-variant-list_item > .image { margin-right: 12px; }
+  body.p-animes-show .l-content .b-db_entry-variant-list_item > .image img { border-radius: 8px; box-shadow: 0 2px 6px rgba(48, 91, 137, 0.12); }
+  body.p-animes-show .l-content .b-db_entry-variant-list_item > .info { flex: 1; min-width: 0; }
+  body.p-animes-show .l-content .b-db_entry-variant-list_item .b-user_rate .b-add_to_list :is(.trigger, .option) { max-width: 240px; }
+  body.p-animes-show .l-content .b-db_entry-variant-list_item > .info .name .b-link { color: var(--lg-entry-ink); line-height: 20px; white-space: normal; }
+  body.p-animes-show .l-content .b-db_entry-variant-list_item > .info .name .b-link:is(:hover, :focus-visible) { color: var(--link-hover-color); }
+  body.p-animes-show .l-content .b-db_entry-variant-list_item > .info .line { color: #526b80; }
+  body.p-animes-show .c-authors .b-height_shortener .shade { background: linear-gradient(transparent, rgba(219, 237, 250, 0.86)); }
+  body.p-animes-show .c-authors .b-height_shortener .expand > span { border-radius: 8px; padding: 3px 9px; background: rgba(246, 252, 255, 0.76); color: var(--lg-entry-ink); }
+
+  body.p-animes-show .l-content .b-catalog_entry .image-cutter {
+    border: 1px solid var(--lg-entry-edge);
+    border-radius: 12px !important;
+    box-shadow: 0 3px 9px rgba(48, 91, 137, 0.13);
+  }
+  body.p-animes-show .l-content .b-catalog_entry .title { margin-top: 6px; color: #26445d; font-size: 12px; line-height: 18px; text-shadow: none; }
+  body.p-animes-show .l-content .b-catalog_entry .cover { transition: transform var(--lg-entry-duration) ease; }
+  body.p-animes-show .l-content .b-catalog_entry .cover:is(:hover, :focus-visible) { transform: translateY(-3px); }
+  body.p-animes-show .l-content .b-catalog_entry .cover:is(:hover, :focus-visible) .title { color: var(--link-hover-color); }
+  body.p-animes-show .c-screenshots .c-screenshot,
+  body.p-animes-show .c-videos .video-link {
+    border: 1px solid var(--lg-entry-edge);
+    border-radius: 12px;
+    box-shadow: 0 3px 9px rgba(48, 91, 137, 0.12);
+    transition: transform var(--lg-entry-duration) ease;
+  }
+  body.p-animes-show .c-screenshots .c-screenshot img,
+  body.p-animes-show .c-videos .video-link img { border-radius: 11px; }
+  body.p-animes-show .c-screenshots .c-screenshot img { display: block; width: 100%; height: auto; }
+  body.p-animes-show .c-screenshots .c-screenshot:is(:hover, :focus-visible),
+  body.p-animes-show .c-videos .video-link:is(:hover, :focus-visible) { transform: translateY(-2px); }
+  body.p-animes-show .c-videos .b-video .name { margin-top: 6px; color: #26445d; font-size: 12px; line-height: 18px; }
+
+  @media (prefers-reduced-motion: reduce) {
+    body.p-animes-show .l-content .b-catalog_entry .cover,
+    body.p-animes-show .c-screenshots .c-screenshot,
+    body.p-animes-show .c-videos .video-link { transition: none; transform: none; }
+  }
+}
+
+/* LG COMPONENT 20: EDITORIAL TITLE HERO AND PAGE ATMOSPHERE. */
+@media screen {
+  body.p-animes-show {
+    --lg-hero-surface: rgba(241, 250, 255, 0.40);
+    --lg-hero-orb: rgba(122, 207, 227, 0.25);
+  }
+  body:is(.p-mangas-show, .p-ranobe-show) {
+    --lg-canvas: #dedbf2;
+    --lg-shell: rgba(250, 248, 255, 0.28);
+    --lg-scene-start: #edeafb;
+    --lg-scene-middle: #d0cfef;
+    --lg-scene-soft: #e4dcf1;
+    --lg-scene-end: #e1e6f8;
+    --lg-scene-ambient: rgba(172, 171, 225, 0.35);
+    --lg-scene-rim: rgba(181, 170, 227, 0.44);
+    --lg-hero-surface: rgba(248, 245, 255, 0.42);
+    --lg-hero-orb: rgba(171, 162, 221, 0.28);
+  }
+  body.p-animes-show header.head { padding: 8px 6px 14px; margin-bottom: 10px; }
+  body.p-animes-show header.head h1 {
+    display: block;
+    margin-bottom: 10px;
+    color: #26445d;
+    font-size: clamp(26px, 2.5vw, 40px);
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.025em;
+    overflow-wrap: anywhere;
+    text-shadow: none;
+  }
+  body.p-animes-show header.head h1 .b-separator { color: #8299af; font-weight: 400; }
+  body.p-animes-show header.head .b-breadcrumbs { font-size: 12px; line-height: 18px; }
+  body.p-animes-show .b-db_entry {
+    display: grid;
+    grid-template-columns: minmax(180px, 26%) minmax(0, 1fr);
+    align-items: start;
+    gap: 22px 26px;
+    padding: 22px;
+    border: 1px solid var(--lg-entry-edge);
+    border-radius: 24px;
+    background:
+      radial-gradient(ellipse 24rem 30rem at -8% 12%, var(--lg-hero-orb), transparent 75%),
+      linear-gradient(120deg, rgba(255, 255, 255, 0.40), rgba(255, 255, 255, 0.04) 70%),
+      var(--lg-hero-surface);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.86), 0 8px 24px rgba(56, 84, 130, 0.08);
+  }
+  body.p-animes-show .b-db_entry::before,
+  body.p-animes-show .b-db_entry::after { content: none; }
+  body.p-animes-show .b-db_entry > .c-image {
+    grid-column: 1;
+    grid-row: 1 / 3;
+    float: none;
+    width: auto;
+    min-width: 0;
+    margin: 0;
+  }
+  body.p-animes-show .b-db_entry > .c-about {
+    grid-column: 2;
+    grid-row: 1;
+    float: none;
+    width: auto;
+    min-width: 0;
+    margin: 0;
+  }
+  body.p-animes-show .c-about > .cc { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(180px, 0.8fr); gap: 22px; }
+  body.p-animes-show .c-about > .cc::before,
+  body.p-animes-show .c-about > .cc::after { content: none; }
+  body.p-animes-show .c-about :is(.c-info-left, .c-info-right) { float: none; width: auto; min-width: 0; margin: 0; }
+  body.p-animes-show .c-info-right { display: block; }
+  body.p-animes-show .c-info-right > .block { min-width: 0; margin: 0 0 18px; }
+  body.p-animes-show .c-info-right > :is(.b-watch_banner, .b-link_button) { margin: 0; }
+  body.p-animes-show .c-info-right .b-watch_banner { padding: 12px; gap: 8px; }
+  body.p-animes-show .c-info-right .b-watch_banner__icon { width: 34px; height: 34px; }
+  body.p-animes-show .c-info-right .b-watch_banner__title { font-size: 14px; }
+  body.p-animes-show .c-info-right .b-watch_banner__arrow { font-size: 18px; }
+  body.p-animes-show .b-db_entry > .c-description { grid-column: 2; grid-row: 2; width: auto; min-width: 0; margin: 0; padding: 0; }
+  body.p-animes-show .b-db_entry :is(.c-info-left, .c-info-right, .c-description) .subheadline {
+    margin-bottom: 10px;
+    padding: 0;
+    border: none;
+    border-radius: 0;
+    background: none;
+    box-shadow: none;
+    color: var(--lg-entry-ink);
+    font-size: 13px;
+  }
+  body.p-animes-show .b-entry-info .line-container { margin-bottom: 8px; }
+  body.p-animes-show .c-image .cc.block { margin-bottom: 16px; }
+  body.p-animes-show .b-db_entry-poster { display: block; width: 100%; }
+  body.p-animes-show .b-db_entry-poster img { display: block; width: 100%; height: auto; }
+  body.p-animes-show .c-image > .b-user_rate { padding: 8px; background: rgba(249, 253, 255, 0.34); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.78); }
+  body.p-animes-show .c-image .b-rate :is(.stars, .text-score) { font-size: 24px; }
+  body.p-animes-show .c-image .b-rate .stars { font-size: 22px; }
+  body.p-animes-show .c-image .b-add_to_list .trigger { font-size: 12px; }
+  body.p-animes-show .c-image .b-add_to_list .trigger .edit::before { width: 20px; margin-right: 4px; }
+  body.p-animes-show .scores { padding: 10px; background: rgba(255, 255, 255, 0.28); }
+  body.p-animes-show .scores .b-rate .stars { font-size: 22px; }
+  body.p-animes-show .scores .b-rate .text-score { font-size: 25px; }
+}
+@media screen and (max-width: 767px) {
+  body.p-animes-show .b-db_entry { grid-template-columns: minmax(140px, 32%) minmax(0, 1fr); gap: 18px; padding: 16px; }
+  body.p-animes-show .c-about > .cc { grid-template-columns: minmax(0, 1fr); }
+  body.p-animes-show .b-db_entry > .c-description { grid-column: 1 / -1; grid-row: 2; }
+  body.p-animes-show .b-db_entry > .c-image { grid-row: 1; }
+}
+@media screen and (max-width: 479px) {
+  body.p-animes-show .b-db_entry { grid-template-columns: minmax(0, 1fr); }
+  body.p-animes-show .b-db_entry > .c-image { grid-column: 1; width: min(100%, 225px); justify-self: center; }
+  body.p-animes-show .b-db_entry > .c-about { grid-column: 1; grid-row: 2; }
+  body.p-animes-show .b-db_entry > .c-description { grid-row: 3; }
+}
+
+/* LG COMPONENT 21: A SINGLE SLIDING REVIEW SELECTION, DRIVEN BY NATIVE STATE. */
+@media screen {
+  body.p-animes-show .b-reviews_navigation .navigation-container {
+    --lg-tab-index: 0;
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 4px;
+    height: auto;
+    padding: 4px;
+    margin-bottom: 12px;
+    border: 1px solid var(--lg-entry-edge);
+    border-radius: 18px;
+    background: rgba(242, 249, 255, 0.42);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.86);
+  }
+  body.p-animes-show .b-reviews_navigation .navigation-container:has(> .navigation-node:nth-child(2).is-active) { --lg-tab-index: 1; }
+  body.p-animes-show .b-reviews_navigation .navigation-container:has(> .navigation-node:nth-child(3).is-active) { --lg-tab-index: 2; }
+  body.p-animes-show .b-reviews_navigation .navigation-container:has(> .navigation-node:nth-child(4).is-active) { --lg-tab-index: 3; }
+  body.p-animes-show .b-reviews_navigation .navigation-container::before {
+    content: '';
+    position: absolute;
+    z-index: -1;
+    top: 4px;
+    bottom: 4px;
+    left: 4px;
+    width: calc((100% - 20px) / 4);
+    border: 1px solid rgba(255, 255, 255, 0.86);
+    border-radius: 14px;
+    background: linear-gradient(120deg, rgba(255, 255, 255, 0.58), rgba(255, 255, 255, 0.10)), var(--lg-entry-tint);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.92), 0 2px 6px rgba(48, 91, 137, 0.09);
+    box-sizing: border-box;
+    transform: translateX(calc(var(--lg-tab-index) * (100% + 4px)));
+    transition: transform 220ms cubic-bezier(0.2, 0.7, 0.3, 1);
+    pointer-events: none;
+  }
+  body.p-animes-show .b-reviews_navigation .navigation-container .navigation-node {
+    position: relative;
+    min-width: 0;
+    min-height: 48px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0;
+    padding: 5px 4px;
+    border: none;
+    border-radius: 14px;
+    background: transparent;
+    color: #345b75;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 18px;
+    letter-spacing: normal;
+    text-transform: none;
+    box-shadow: none;
+    transition: color 160ms ease, background-color 160ms ease;
+  }
+  body.p-animes-show .b-reviews_navigation .navigation-container .navigation-node.is-active { color: var(--lg-entry-ink); font-weight: 700; }
+  body.p-animes-show .b-reviews_navigation .navigation-container .navigation-node:is(:hover, :focus-visible) { background: rgba(255, 255, 255, 0.30); color: var(--lg-entry-ink); }
+  body.p-animes-show .b-reviews_navigation .navigation-container .navigation-node.is-empty { color: #61788b; }
+  body.p-animes-show .b-reviews_navigation .navigation-container .navigation-node .label { display: block; max-width: 100%; text-align: center; }
+  body.p-animes-show .b-reviews_navigation .navigation-container .navigation-node .label span { display: block; white-space: normal; text-decoration: none; }
+  body.p-animes-show .b-reviews_navigation .navigation-container .navigation-node .label::before { display: none; }
+  body.p-animes-show .b-reviews_navigation .navigation-container .navigation-node .count { display: block; margin: 0; color: #526b80; font-size: 11px; line-height: 16px; }
+  body.p-animes-show .b-reviews_navigation .navigation-container .navigation-node.is-empty :is(.label, .count) { color: #61788b; }
+  body.p-animes-show .b-reviews_navigation .navigation-container .navigation-node .count::before,
+  body.p-animes-show .b-reviews_navigation .navigation-container .navigation-node .count::after { content: none; }
+  @media (prefers-reduced-motion: reduce) {
+    body.p-animes-show .b-reviews_navigation .navigation-container::before,
+    body.p-animes-show .b-reviews_navigation .navigation-container .navigation-node { transition: none; }
+  }
+}
+
+/* LG COMPONENT 22: GLOBAL SEARCH AND TYPED MINI-CARDS. */
+@media screen {
+  body {
+    --lg-ui-ink: #26445d;
+    --lg-ui-muted: #526b80;
+    --lg-ui-edge: rgba(255, 255, 255, 0.78);
+    --lg-ui-surface: rgba(242, 250, 255, 0.46);
+    --lg-ui-accent: #487f9f;
+  }
+  body .l-top_menu-v2 .global-search .field input {
+    width: 100%;
+    margin-left: 0;
+    padding-left: 36px;
+    padding-right: 34px;
+    border: 1px solid rgba(130, 174, 204, 0.50);
+    border-radius: 14px;
+    color: var(--lg-ui-ink);
+    background: rgba(249, 253, 255, 0.76);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.88);
+  }
+  body .l-top_menu-v2 .global-search .field input:focus { outline: 2px solid var(--lg-menu-accent, #4e91b3); outline-offset: -1px; }
+  body .l-top_menu-v2 .global-search .search-marker::before { margin-left: 0; color: var(--lg-menu-accent, #487f9f); }
+  body .l-top_menu-v2 .global-search .search-results {
+    width: 100%;
+    margin-left: 0;
+    max-height: min(70vh, 620px);
+    overflow-y: auto;
+    border: 1px solid var(--lg-ui-edge);
+    border-radius: 18px;
+    background: rgba(237, 247, 254, 0.98);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.92), 0 12px 32px rgba(48, 91, 137, 0.18);
+  }
+  body .l-top_menu-v2 .global-search .search-results > .inner { padding: 7px; }
+  body .l-top_menu-v2 .global-search .search-results :is(.search-mode, .b-db_entry-variant-list_item, .nothing_found) {
+    --lg-kind-ink: #2e6387;
+    --lg-kind-tint: rgba(139, 195, 226, 0.25);
+    margin: 3px 0;
+    padding: 9px 12px;
+    border: 1px solid transparent;
+    border-radius: 11px;
+    color: var(--lg-kind-ink);
+    font-size: 13px;
+    line-height: 20px;
+    transition: background-color 140ms ease;
+  }
+  body .l-top_menu-v2 .global-search .search-results :is([data-mode="manga"], [data-type="manga"]) { --lg-kind-ink: #63678f; --lg-kind-tint: rgba(181, 181, 224, 0.26); }
+  body .l-top_menu-v2 .global-search .search-results :is([data-mode="ranobe"], [data-type="ranobe"]) { --lg-kind-ink: #76628d; --lg-kind-tint: rgba(205, 180, 224, 0.26); }
+  body .l-top_menu-v2 .global-search .search-results :is([data-mode="character"], [data-type="character"]) { --lg-kind-ink: #287576; --lg-kind-tint: rgba(139, 213, 207, 0.26); }
+  body .l-top_menu-v2 .global-search .search-results :is([data-mode="person"], [data-type="person"]) { --lg-kind-ink: #8c6378; --lg-kind-tint: rgba(219, 179, 198, 0.26); }
+  body .l-top_menu-v2 .global-search .search-results :is(.search-mode, .b-db_entry-variant-list_item, .nothing_found):is(.active, :focus-visible, :hover) {
+    background: var(--lg-kind-tint);
+    border-color: var(--lg-ui-edge);
+    color: var(--lg-kind-ink);
+    box-shadow: inset 3px 0 0 var(--lg-kind-ink);
+  }
+  body .l-top_menu-v2 .global-search .search-results :is(.search-mode, .b-db_entry-variant-list_item)::before { content: none; }
+  body .l-top_menu-v2 .global-search .search-results .inner :is(.search-mode, .b-db_entry-variant-list_item, .nothing_found):is(.active, :focus-visible, :hover) { border-radius: 11px; }
+  body .l-top_menu-v2 .global-search .search-results .inner :is(.search-mode, .b-db_entry-variant-list_item, .nothing_found) + :is(.search-mode, .b-db_entry-variant-list_item, .nothing_found) { border-top-color: transparent; }
+  body .l-top_menu-v2 .global-search .search-results .b-db_entry-variant-list_item img { border-radius: 8px; }
+  body .l-top_menu-v2 .global-search .search-results .b-db_entry-variant-list_item .name a { color: var(--lg-kind-ink); line-height: 20px; }
+
+  body .tooltip:has(.b-catalog_entry-tooltip) { --lg-kind-ink: #2e6387; --lg-kind-tint: rgba(139, 195, 226, 0.18); max-width: calc(100vw - 20px); }
+  body .tooltip:has(.inner > .line[itemprop="name"] a[href*="/mangas/"]) { --lg-kind-ink: #63678f; --lg-kind-tint: rgba(181, 181, 224, 0.20); }
+  body .tooltip:has(.inner > .line[itemprop="name"] a[href*="/ranobe/"]) { --lg-kind-ink: #76628d; --lg-kind-tint: rgba(205, 180, 224, 0.20); }
+  body .tooltip:has(.inner > .line[itemprop="name"] a[href*="/characters/"]) { --lg-kind-ink: #287576; --lg-kind-tint: rgba(139, 213, 207, 0.20); }
+  body .tooltip:has(.inner > .line[itemprop="name"] a[href*="/people/"]) { --lg-kind-ink: #8c6378; --lg-kind-tint: rgba(219, 179, 198, 0.20); }
+  body .tooltip:has(.b-catalog_entry-tooltip) .tooltip-inner {
+    padding: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.92);
+    border-radius: 18px;
+    background: linear-gradient(130deg, rgba(255, 255, 255, 0.64), var(--lg-kind-tint)), rgba(241, 248, 254, 0.98);
+    color: var(--lg-ui-ink);
+    box-shadow: inset 0 1px 0 #fff, 0 10px 30px rgba(45, 79, 118, 0.20);
+  }
+  body .tooltip:has(.b-catalog_entry-tooltip) [class^="dropshadow-"] { display: none; }
+
+  body .tooltip .b-catalog_entry-tooltip .inner > .line[itemprop="name"] { margin-bottom: 9px; }
+  body .tooltip .b-catalog_entry-tooltip .inner > .line[itemprop="name"] .name { color: var(--lg-kind-ink); }
+  body .tooltip .b-catalog_entry-tooltip .inner { color: var(--lg-ui-ink); font-size: 12px; line-height: 1.6; }
+  body .tooltip .b-catalog_entry-tooltip .inner .key { color: var(--lg-ui-muted); }
+  body .tooltip .b-catalog_entry-tooltip .additional-images .title { color: var(--lg-kind-ink); font-size: 11px; }
+  body .tooltip .b-catalog_entry-tooltip .image-cutter { border-radius: 8px !important; border: 1px solid rgba(255, 255, 255, 0.86); }
+  body .tooltip .entry-tooltip_container > a img { border-radius: 12px; }
+  @media (prefers-reduced-motion: reduce) {
+    body .l-top_menu-v2 .global-search .search-results :is(.search-mode, .b-db_entry-variant-list_item, .nothing_found) { transition: none; }
+  }
+}
+
+/* LG COMPONENT 23: SHARED SURFACES FOR THE NEWLY AUTHORIZED SECTIONS. */
+@media screen {
+  body:is(.p-dashboards-show, .p-profiles-edit, .p-achievements, .p-clubs-index, .p-clubs-show, .p-profiles-clubs, .p-profiles-favorites) .l-page :is(.headline, .midheadline, .subheadline) {
+    padding: 9px 12px;
+    border: 1px solid var(--lg-ui-edge);
+    border-radius: 13px;
+    background: linear-gradient(115deg, rgba(255, 255, 255, 0.48), rgba(255, 255, 255, 0.06)), var(--lg-ui-surface);
+    color: var(--lg-ui-ink);
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 20px;
+    letter-spacing: normal;
+    text-transform: none;
+    text-shadow: none;
+    transition: none;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.86);
+  }
+  body:is(.p-dashboards-show, .p-profiles-edit, .p-achievements, .p-clubs-index, .p-clubs-show, .p-profiles-clubs, .p-profiles-favorites) .l-page :is(.headline, .midheadline, .subheadline)::after { content: none; }
+  body:is(.p-dashboards-show, .p-profiles-edit, .p-achievements, .p-clubs-index, .p-clubs-show, .p-profiles-clubs, .p-profiles-favorites) .l-page :is(.headline, .midheadline, .subheadline) > a { color: inherit; }
+  body:is(.p-dashboards-show, .p-profiles-edit, .p-achievements, .p-clubs-index, .p-clubs-show, .p-profiles-clubs, .p-profiles-favorites) .l-page .b-link_button {
+    padding: 7px 12px;
+    border: 1px solid var(--lg-ui-edge);
+    border-radius: 11px !important;
+    background: rgba(244, 251, 255, 0.72);
+    color: #345f7d;
+    font-weight: 600;
+    text-shadow: none;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.88), 0 2px 7px rgba(48, 91, 137, 0.07);
+  }
+  body:is(.p-dashboards-show, .p-profiles-edit, .p-achievements, .p-clubs-index, .p-clubs-show, .p-profiles-clubs, .p-profiles-favorites) .l-page .b-link_button::before { content: none; }
+  body:is(.p-dashboards-show, .p-profiles-edit, .p-achievements, .p-clubs-index, .p-clubs-show, .p-profiles-clubs, .p-profiles-favorites) .l-page .b-link_button:is(:hover, :focus-visible) { background: rgba(255, 255, 255, 0.94); color: #1f6d78; }
+}
+
+/* LG COMPONENT 24: HOME — KEEP NATIVE FEEDS AND CAROUSELS. */
+@media screen {
+  body.p-dashboards-show .v2 > .block2 {
+    padding: 18px;
+    border: 1px solid var(--lg-ui-edge);
+    border-radius: 22px;
+    background: rgba(238, 248, 255, 0.30);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.84), 0 5px 18px rgba(48, 91, 137, 0.06);
+  }
+  body.p-dashboards-show .v2 .my-list { padding: 14px; border: 1px solid var(--lg-ui-edge); border-radius: 16px; background: rgba(245, 251, 255, 0.48); }
+  body.p-dashboards-show .v2 .my-list .label { color: var(--lg-ui-muted); font-size: 12px; }
+  body.p-dashboards-show .v2 .my-list .progress { border-radius: 4px; background: rgba(255, 255, 255, 0.62); overflow: hidden; }
+  body.p-dashboards-show .v2 .my-list .progress .completed { background: #5a9abd; }
+  body.p-dashboards-show .v2 .f-sections { min-width: 0; }
+  body.p-dashboards-show .v2 .fc-user-sections .f-headline .midheadline { border-radius: 11px; color: #2e6387; background: rgba(183, 220, 241, 0.45); }
+  body.p-dashboards-show .v2 .fc-user-sections .f-headline .midheadline.blue { color: #63678f; background: rgba(202, 201, 234, 0.45); }
+  body.p-dashboards-show .v2 .fc-user-sections .f-headline .midheadline.green { color: #76628d; background: rgba(219, 202, 235, 0.45); }
+  body.p-dashboards-show .v2 .fc-user-sections .tag-link {
+    padding: 4px 8px;
+    border: 1px solid var(--lg-ui-edge);
+    border-radius: 9px;
+    color: #345f7d;
+    background: rgba(222, 242, 253, 0.54);
+    font-size: 12px;
+    line-height: 18px;
+  }
+  body.p-dashboards-show .v2 .fc-user-sections .tag-link.manga-tag { color: #63678f; background: rgba(213, 210, 239, 0.54); border-color: var(--lg-ui-edge); }
+  body.p-dashboards-show .v2 .fc-user-sections .tag-link.anime-tag { color: #345f7d; background: rgba(183, 220, 241, 0.54); border-color: var(--lg-ui-edge); }
+  body.p-dashboards-show .v2 .fc-user-sections .tag-link.ranobe-tag { color: #76628d; background: rgba(226, 211, 241, 0.54); border-color: var(--lg-ui-edge); }
+  body.p-dashboards-show .v2 .fc-user-sections .tag-link:hover { background-color: rgba(255, 255, 255, 0.90); }
+  body.p-dashboards-show .v2 .b-catalog_entry .image-cutter { border-radius: 12px !important; border: 1px solid var(--lg-ui-edge); box-shadow: 0 3px 9px rgba(48, 91, 137, 0.12); }
+  body.p-dashboards-show .v2 .b-catalog_entry .title { color: var(--lg-ui-ink); line-height: 18px; }
+  body.p-dashboards-show .v2 .b-news_wall-topic { min-width: 0; border-radius: 16px; }
+  body.p-dashboards-show .v2 .b-news_wall-topic .poster { border-radius: 14px; overflow: hidden; box-shadow: 0 3px 10px rgba(48, 91, 137, 0.12); }
+  body.p-dashboards-show .v2 .b-news_wall-topic .title { color: var(--lg-ui-ink); line-height: 1.5; }
+  body.p-dashboards-show .v2 .b-news_line-topic { padding: 9px; border: 1px solid rgba(255, 255, 255, 0.58); border-radius: 12px; background: rgba(246, 252, 255, 0.36); }
+  body.p-dashboards-show .v2 .db-update { border-radius: 11px; }
+  body.p-dashboards-show .v2 .db-update img { border-radius: 8px; }
+}
+
+/* LG COMPONENT 25: SETTINGS — PRESENTATION ONLY, NATIVE FIELDS INTACT. */
+@media screen {
+  body.p-profiles-edit .block.is-own-profile > .b-options-floated {
+    position: static;
+    float: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 6px;
+    margin: 0 0 14px;
+    padding: 0;
+  }
+  body.p-profiles-edit .block.is-own-profile > .b-options-floated > a { padding: 6px 10px; border: 1px solid var(--lg-ui-edge); border-radius: 10px; background: rgba(245, 251, 255, 0.48); color: #345f7d; font-size: 12px; line-height: 20px; }
+  body.p-profiles-edit .block.is-own-profile > .b-options-floated > a::after { content: none; }
+  body.p-profiles-edit .block.is-own-profile > .b-options-floated > a.selected { background: rgba(156, 207, 232, 0.32); color: #285775; box-shadow: inset 0 -2px 0 #487f9f; }
+  body.p-profiles-edit .edit-page { padding: 20px; min-width: 0; border: 1px solid var(--lg-ui-edge); border-radius: 20px; background: rgba(243, 250, 255, 0.44); color: var(--lg-ui-ink); }
+  body.p-profiles-edit .edit-page .b-input { min-width: 0; margin-bottom: 20px; }
+  body.p-profiles-edit .edit-page .b-input label { color: var(--lg-ui-ink); font-size: 13px; line-height: 20px; }
+  body.p-profiles-edit .edit-page .b-input > :is(input:not([type="hidden"]):not([type="checkbox"]):not([type="radio"]):not([type="file"]):not([type="submit"]), select, textarea) {
+    max-width: 100%;
+    min-height: 36px;
+    padding: 7px 10px;
+    border: 1px solid rgba(123, 163, 191, 0.42);
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.78);
+    color: var(--lg-ui-ink);
+    font: inherit;
+    line-height: 20px;
+  }
+  body.p-profiles-edit .edit-page .b-input > :is(input, select, textarea):focus-visible { outline: 2px solid #487f9f; outline-offset: 2px; }
+  body.p-profiles-edit .edit-page :is(input[type="checkbox"], input[type="radio"]) { accent-color: #487f9f; }
+  body.p-profiles-edit .edit-page .b-input .hint { max-width: 70ch; color: var(--lg-ui-muted); font-size: 12px; line-height: 1.6; }
+  body.p-profiles-edit .edit-page .CodeMirror { max-width: 100%; border: 1px solid rgba(123, 163, 191, 0.42); border-radius: 12px; font-size: 13px; }
+  body.p-profiles-edit .l-page :is(.btn-primary, .btn-submit) { padding: 8px 14px; border: 1px solid var(--lg-ui-edge); border-radius: 11px; background: #3f7396; color: #fff; font-size: 13px; line-height: 20px; text-shadow: none; }
+  body.p-profiles-edit .l-page :is(.btn-primary, .btn-submit):hover { background: #356784; }
+  body.p-profiles-edit .l-page :is(.btn-primary, .btn-submit):focus-visible { outline: 2px solid #235b88; outline-offset: 3px; }
+}
+
+/* LG COMPONENT 26: ACHIEVEMENT PAGES — PRESERVE LEVELS AND PROGRESS. */
+@media screen {
+  body.p-achievements .cc-achievements { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 16px; }
+  body.p-achievements .cc-achievements::before,
+  body.p-achievements .cc-achievements::after { content: none; }
+  body.p-achievements .cc-achievements > .b-achievement {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 140px;
+    align-items: start;
+    gap: 16px;
+    width: auto;
+    min-width: 0;
+    margin: 0;
+    padding: 14px;
+    border: 1px solid var(--lg-ui-edge);
+    border-radius: 17px;
+    background: rgba(243, 250, 255, 0.46);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.86), 0 3px 12px rgba(48, 91, 137, 0.07);
+  }
+  body.p-achievements .cc-achievements > .b-achievement > :is(.c-about, .c-image) { float: none; width: auto; min-width: 0; margin: 0; padding: 0; }
+  body.p-achievements .b-achievement .title { color: #285775; font-size: 15px; line-height: 21px; }
+  body.p-achievements .b-achievement :is(.hint, .percent) { color: var(--lg-ui-muted); font-size: 12px; line-height: 18px; }
+  body.p-achievements .b-achievement .text { color: var(--lg-ui-ink); font-size: 12px; line-height: 1.6; }
+  body.p-achievements .b-achievement .progress { height: 8px; border-radius: 4px; background: rgba(255, 255, 255, 0.62); overflow: hidden; }
+  body.p-achievements .b-achievement .progress > .bar { height: 100%; border-radius: inherit; background: linear-gradient(110deg, #5a9abd, #598aa6); }
+  body.p-achievements .cc-achievements > .b-achievement > .c-image { aspect-ratio: 2 / 1; }
+  body.p-achievements .cc-achievements > .b-achievement .c-image .inner { position: relative; width: 100%; height: auto; padding: 0; }
+  body.p-achievements .cc-achievements > .b-achievement .c-image .inner > a { display: block; }
+  body.p-achievements .b-achievement .c-image .border { border-width: 1px; border-radius: 12px; background: transparent; }
+  body.p-achievements .b-achievement .c-image img { display: block; width: 100%; height: auto; border-radius: 12px; }
+  body.p-achievements .b-badge { border-radius: 12px; box-shadow: 0 3px 9px rgba(48, 91, 137, 0.10); }
+  body.p-achievements .b-badge img { border-radius: 11px; }
+}
+@media screen and (max-width: 767px) {
+  body.p-achievements .cc-achievements { grid-template-columns: minmax(0, 1fr); }
+}
+@media screen and (max-width: 479px) {
+  body.p-achievements .cc-achievements > .b-achievement { grid-template-columns: minmax(0, 1fr) 100px; gap: 12px; padding: 12px; }
+}
+
+/* LG COMPONENT 27: CLUB CATALOG, PERSONAL CLUBS AND CLUB PAGES. */
+@media screen {
+  body:is(.p-clubs-index, .p-profiles-clubs) .b-clubs:has(> .b-club.detailed) { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap: 16px; }
+  body:is(.p-clubs-index, .p-profiles-clubs) .b-clubs::before,
+  body:is(.p-clubs-index, .p-profiles-clubs) .b-clubs::after { content: none; }
+  body:is(.p-clubs-index, .p-profiles-clubs) .b-clubs > .b-club.detailed { float: none; width: auto; min-width: 0; min-height: 128px; height: auto; margin: 0; padding: 14px; border: 1px solid var(--lg-ui-edge); border-radius: 17px; background: rgba(244, 251, 255, 0.44); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.86), 0 3px 12px rgba(48, 91, 137, 0.07); }
+  body:is(.p-clubs-index, .p-profiles-clubs) .b-club .logo { border-radius: 12px; }
+  body:is(.p-clubs-index, .p-profiles-clubs) .b-club .name { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; white-space: normal; color: #285775; font-size: 14px; line-height: 20px; }
+  body:is(.p-clubs-index, .p-profiles-clubs) .b-club .info { color: var(--lg-ui-muted); font-size: 12px; line-height: 19px; white-space: normal; }
+  body.p-clubs-show .b-clubs-menu { padding: 14px; border: 1px solid var(--lg-ui-edge); border-radius: 18px; background: rgba(243, 250, 255, 0.46); }
+  body.p-clubs-show .l-content > .block { padding: 14px; border: 1px solid rgba(255, 255, 255, 0.62); border-radius: 18px; background: rgba(244, 251, 255, 0.28); }
+  body.p-clubs-show .l-content > .logo.block { padding: 0; border: none; background: none; }
+  body.p-clubs-show .logo img { max-width: 100%; border-radius: 17px; }
+}
+
+/* LG COMPONENT 28: FULL FAVOURITES PAGE — NATIVE CATEGORIES AND SORTING. */
+@media screen {
+  body.p-profiles-favorites .block.is-own-profile { padding: 16px; border: 1px solid var(--lg-ui-edge); border-radius: 20px; background: rgba(241, 250, 255, 0.30); }
+  body.p-profiles-favorites .cc-favourites { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 20px 16px; padding: 4px; overflow: visible; }
+  body.p-profiles-favorites .cc-favourites::before,
+  body.p-profiles-favorites .cc-favourites::after { content: none; }
+  body.p-profiles-favorites .cc-favourites > .b-catalog_entry { --lg-card-ink: #2e6387; float: none; width: auto; min-width: 0; margin: 0; }
+  body.p-profiles-favorites .cc-favourites > .c-manga { --lg-card-ink: #63678f; }
+  body.p-profiles-favorites .cc-favourites > .c-character { --lg-card-ink: #287576; }
+  body.p-profiles-favorites .cc-favourites > .c-person { --lg-card-ink: #8c6378; }
+  body.p-profiles-favorites .cc-favourites .cover { position: relative; display: block; transition: transform 160ms ease; }
+  body.p-profiles-favorites .cc-favourites .image-cutter { border: 1px solid var(--lg-ui-edge); border-radius: 14px !important; box-shadow: 0 3px 10px rgba(48, 91, 137, 0.13); }
+  body.p-profiles-favorites .cc-favourites .title { margin-top: 7px; color: var(--lg-card-ink); font-size: 12px; line-height: 18px; }
+  body.p-profiles-favorites .cc-favourites .cover:is(:hover, :focus-visible) { transform: translateY(-3px); }
+  body.p-profiles-favorites .cc-favourites .cover:focus-visible { outline: 2px solid var(--lg-card-ink); outline-offset: 3px; border-radius: 14px; }
+  @media (prefers-reduced-motion: reduce) {
+    body.p-profiles-favorites .cc-favourites .cover { transition: none; transform: none; }
+  }
+}
+@media screen and (max-width: 767px) {
+  body.p-dashboards-show .v2 > .block2 { padding: 12px; }
+  body.p-profiles-edit .edit-page { padding: 14px; }
+  body.p-profiles-favorites .block.is-own-profile { padding: 12px; }
+  body.p-profiles-favorites .cc-favourites { grid-template-columns: repeat(auto-fill, minmax(90px, 1fr)); gap: 16px 10px; }
+}
+
+/* LG COMPONENT 29: LIST EDITOR, SIDEBAR CHARTS AND LAVENDER MANGA */
+@media screen {
+  body.p-user_rates-index {
+    --lg-list-surface: rgba(237, 248, 255, .56);
+    --lg-list-ink: #26445d;
+    --lg-list-bar-0: #497e9f;
+    --lg-list-bar-1: #5c8fae;
+    --lg-list-bar-2: #709bb5;
+    --lg-list-bar-3: #8ab0c7;
+  }
+  body.p-user_rates-index:has(.mylist a[href*="/list/manga"]) {
+    --lg-list-surface: rgba(240, 237, 253, .58);
+    --lg-list-ink: #535776;
+    --lg-list-bar-0: #7377a4;
+    --lg-list-bar-1: #8589b5;
+    --lg-list-bar-2: #989bc5;
+    --lg-list-bar-3: #b3b4d8;
+    --lg-scene-start: #edeafb;
+    --lg-scene-middle: #d0cfef;
+    --lg-scene-soft: #e4dcf1;
+    --lg-scene-end: #e1e6f8;
+    --lg-scene-ambient: rgba(172,171,225,.35);
+    --lg-scene-rim: rgba(181,170,227,.44);
+  }
+  #user_rates_index .l-content > .subheadline,
+  #user_rates_index .list-groups > header > .subheadline {
+    color: var(--lg-list-ink);
+    background: linear-gradient(115deg, rgba(255,255,255,.42), rgba(255,255,255,.06)), var(--lg-list-surface);
+  }
+  #user_rates_index .l-menu .subheadline {
+    padding: 9px 12px;
+    border: 1px solid rgba(255,255,255,.78);
+    border-radius: 12px;
+    background: linear-gradient(115deg, rgba(255,255,255,.34), transparent), var(--lg-list-surface);
+    color: var(--lg-list-ink);
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 20px;
+    letter-spacing: normal;
+    text-transform: none;
+    text-shadow: none;
+    box-shadow: inset 0 1px 0 rgba(255,255,255,.7);
+  }
+  #user_rates_index .l-menu .subheadline::after { content: none; }
+  #user_rates_index .mini-charts .bar.horizontal .line {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) var(--lg-chart-label, 78px);
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 5px;
+    padding: 0;
+    height: auto;
+    min-height: 18px;
+  }
+  #user_rates_index .mini-charts .bar.horizontal .x_label {
+    grid-column: 2;
+    grid-row: 1;
+    float: none;
+    min-width: 16px;
+    color: var(--lg-list-ink);
+    font-size: 11px;
+    line-height: 18px;
+    text-align: right;
+  }
+  #user_rates_index .mini-charts .scores { --lg-chart-label: 20px; }
+  #user_rates_index .mini-charts .ratings { --lg-chart-label: 44px; }
+  #user_rates_index .mini-charts .bar.horizontal .bar-container {
+    grid-column: 1;
+    grid-row: 1;
+    min-width: 0;
+    margin: 0;
+    height: 18px;
+    border-radius: 9px;
+    background: rgba(255,255,255,.27);
+  }
+  #user_rates_index .mini-charts .bar-container > .bar {
+    --lg-list-bar: var(--lg-list-bar-0);
+    height: 18px;
+    border-radius: 9px;
+    background: linear-gradient(180deg, rgba(255,255,255,.24), transparent 75%), var(--lg-list-bar);
+    box-shadow: inset 0 1px 0 rgba(255,255,255,.65);
+  }
+  #user_rates_index .mini-charts .bar-container > .s1 { --lg-list-bar: var(--lg-list-bar-1); }
+  #user_rates_index .mini-charts .bar-container > .s2 { --lg-list-bar: var(--lg-list-bar-2); }
+  #user_rates_index .mini-charts .bar-container > .s3 { --lg-list-bar: var(--lg-list-bar-3); }
+  #user_rates_index .mini-charts .bar-container .value {
+    color: #fff;
+    font-size: 11px;
+    line-height: 18px;
+    font-weight: 600;
+    text-shadow: 0 1px 2px rgba(30,48,74,.3);
+    font-variant-numeric: tabular-nums;
+  }
+  #user_rates_index .mini-charts .bar-container > .s3 .value { color: #283c54; text-shadow: none; }
+  #user_rates_index .stat-categories {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 5px;
+  }
+  #user_rates_index .stat-categories .category {
+    float: none;
+    margin: 0;
+    padding: 4px 7px;
+    max-width: 100%;
+    border: 1px solid rgba(255,255,255,.64);
+    border-radius: 8px;
+    color: var(--lg-list-accent-ink);
+    background: var(--lg-list-surface);
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+  }
+  #user_rates_index .stat-categories .category:hover { background: rgba(255,255,255,.8); text-decoration: none; }
+  #user_rates_index .list-lines tr.edit-form form {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px 14px;
+    height: auto;
+    margin: 10px 0 16px;
+    padding: 18px;
+    overflow: visible;
+    border: 1px solid rgba(255,255,255,.84);
+    border-radius: 18px;
+    color: var(--lg-list-ink);
+    background: linear-gradient(125deg, rgba(255,255,255,.38), transparent), var(--lg-list-surface);
+    box-shadow: inset 0 1px 0 rgba(255,255,255,.8), 0 8px 22px rgba(48,75,117,.08);
+    transition: none;
+  }
+  #user_rates_index .list-lines tr.edit-form form::before,
+  #user_rates_index .list-lines tr.edit-form form::after { content: none; }
+  #user_rates_index .list-lines tr.edit-form form:has(.user_rate_volumes) { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  #user_rates_index .list-lines tr.edit-form form:has(.user_rate_volumes) .b-input:not(.user_rate_text) { display: flex; flex-direction: column; }
+  #user_rates_index .list-lines tr.edit-form form:has(.user_rate_volumes) .b-input:not(.user_rate_text) label { flex: 1; }
+  #user_rates_index .list-lines tr.edit-form .b-input {
+    display: block;
+    min-width: 0;
+    width: auto;
+    margin: 0;
+  }
+  #user_rates_index .list-lines tr.edit-form label { display: block; margin-bottom: 6px; color: var(--lg-list-ink); font-size: 12px; line-height: 18px; }
+  #user_rates_index .list-lines tr.edit-form .b-input :is(select, input, textarea) {
+    width: 100%;
+    max-width: 100%;
+    min-height: 36px;
+    padding: 7px 10px;
+    border: 1px solid rgba(255,255,255,.9);
+    border-radius: 10px;
+    color: var(--lg-list-ink);
+    background: rgba(255,255,255,.76);
+    font: inherit;
+    font-size: 13px;
+    line-height: 20px;
+    box-shadow: inset 0 1px 2px rgba(48,75,117,.04);
+  }
+  #user_rates_index .list-lines tr.edit-form .b-input :is(select, input, textarea):focus { outline: 2px solid var(--lg-list-accent); outline-offset: 2px; }
+  #user_rates_index .list-lines tr.edit-form .user_rate_text { grid-column: 1 / -1; }
+  #user_rates_index .list-lines tr.edit-form .b-input textarea { min-height: 100px; resize: vertical; }
+  #user_rates_index .list-lines tr.edit-form .buttons {
+    grid-column: 2 / -1;
+    order: 2;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 12px;
+    float: none;
+    margin: 0;
+  }
+  #user_rates_index .list-lines tr.edit-form .btn-submit {
+    min-height: 36px;
+    padding: 7px 16px;
+    border: 1px solid rgba(255,255,255,.8);
+    border-radius: 10px;
+    background: var(--lg-list-accent-ink);
+    color: #fff;
+    box-shadow: inset 0 1px 0 rgba(255,255,255,.24);
+  }
+  #user_rates_index .list-lines tr.edit-form .cancel { color: var(--lg-list-accent-ink); font-size: 12px; }
+  #user_rates_index .list-lines tr.edit-form .remove.bottom {
+    grid-column: 1;
+    order: 1;
+    align-self: center;
+    color: #a64258;
+    font-size: 12px;
+    line-height: 18px;
+  }
+  #user_rates_index .list-lines tr.edit-form :is(.btn-submit, .remove):focus-visible { outline: 2px solid var(--lg-list-accent); outline-offset: 2px; }
+}
+@media screen and (max-width: 1100px) {
+  #user_rates_index .list-lines tr.edit-form form,
+  #user_rates_index .list-lines tr.edit-form form:has(.user_rate_volumes) { grid-template-columns: repeat(2, minmax(0, 1fr)); padding: 12px; gap: 12px; }
+  #user_rates_index .list-lines tr.edit-form .buttons { grid-column: 1 / -1; grid-row: auto; }
+  #user_rates_index .list-lines tr.edit-form .remove.bottom { grid-column: 1 / -1; grid-row: auto; }
+}
+
+/* LG COMPONENT 30: TYPE-COLORED LIST ROW HOVER / KEYBOARD FOCUS */
+@media screen {
+  #user_rates_index .list-lines tr.user_rate {
+    --lg-row-rgb: 135, 194, 222;
+    --lg-row-ink: #285d7e;
+  }
+  #user_rates_index .list-lines tr.user_rate:has(.name > a[href*="/mangas/"]) {
+    --lg-row-rgb: 155, 153, 202;
+    --lg-row-ink: #5c5c88;
+  }
+  #user_rates_index .list-lines tr.user_rate:has(.name > a[href*="/ranobe/"]) {
+    --lg-row-rgb: 184, 151, 211;
+    --lg-row-ink: #715887;
+  }
+  #user_rates_index .list-lines tr.user_rate > td {
+    transition: background-color 150ms ease;
+  }
+  #user_rates_index .list-lines tr.user_rate:is(:hover, :focus-within) {
+    background: linear-gradient(112deg, rgba(255,255,255,.08) 0%, rgba(255,255,255,.58) 24%, rgba(255,255,255,.10) 43%, transparent 68%, rgba(255,255,255,.22) 100%);
+  }
+  #user_rates_index .list-lines tr.user_rate:is(:hover, :focus-within) > td {
+    background: linear-gradient(180deg, rgba(255,255,255,.28), transparent 55%, rgba(255,255,255,.10)), rgba(var(--lg-row-rgb), .16);
+    box-shadow: inset 0 1px 0 rgba(255,255,255,.86), inset 0 -1px 0 rgba(255,255,255,.52);
+  }
+  #user_rates_index .list-lines tr.user_rate:is(:hover, :focus-within) > td:first-child {
+    border-radius: 8px 0 0 8px;
+  }
+  #user_rates_index .list-lines tr.user_rate:is(:hover, :focus-within) > td:last-child { border-radius: 0 8px 8px 0; }
+  #user_rates_index .list-lines tr.user_rate:is(:hover, :focus-within) .name > a {
+    color: var(--lg-row-ink);
+    text-decoration: none;
+  }
+  #user_rates_index .list-lines tr.user_rate .name > a:focus-visible {
+    outline: 2px solid var(--lg-row-ink);
+    outline-offset: 2px;
+    border-radius: 3px;
+  }
+}
+@media screen and (prefers-reduced-motion: reduce) {
+  #user_rates_index .list-lines tr.user_rate > td { transition: none; }
+}
+
+/* LG COMPONENT 31: MINI-CARD STATUS MENU, METADATA AND TITLE */
+@media screen {
+  body .tooltip .b-catalog_entry-tooltip .b-add_to_list { width: 220px; max-width: 100%; }
+  body .tooltip .b-catalog_entry-tooltip .b-add_to_list .trigger {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    min-height: 38px;
+    padding: 6px 8px;
+    border: 1px solid rgba(255,255,255,.9);
+    /* Legacy status rules force a 3px radius. */
+    border-radius: 11px !important;
+    color: var(--lg-kind-ink);
+    background: linear-gradient(120deg, rgba(255,255,255,.72), var(--lg-kind-tint));
+    box-shadow: inset 0 1px 0 #fff, 0 3px 9px rgba(45,79,118,.07);
+  }
+  body .tooltip .b-catalog_entry-tooltip .b-add_to_list .trigger-arrow {
+    order: 2;
+    flex: 0 0 22px;
+    float: none;
+    height: 24px;
+    line-height: 24px;
+    color: var(--lg-kind-ink);
+    border-radius: 6px;
+  }
+  body .tooltip .b-catalog_entry-tooltip .b-add_to_list .trigger::before { content: none; }
+  body .tooltip .b-catalog_entry-tooltip .b-add_to_list .edit-trigger {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    min-width: 0;
+    float: none;
+    color: inherit;
+  }
+  body .tooltip .b-catalog_entry-tooltip .b-add_to_list .edit-trigger .edit {
+    flex: 0 0 20px;
+    width: 20px;
+    min-width: 20px;
+    float: none;
+    margin: 0 4px 0 0;
+    color: inherit;
+  }
+  body .tooltip .b-catalog_entry-tooltip .b-add_to_list .text {
+    height: auto;
+    min-width: 0;
+    padding: 0;
+    color: inherit;
+    font-size: 12px;
+    line-height: 20px;
+  }
+  body .tooltip .b-catalog_entry-tooltip .b-add_to_list .edit-trigger .text { overflow: visible; white-space: normal; }
+  body .tooltip .b-catalog_entry-tooltip .b-add_to_list .expanded-options {
+    margin-top: 5px;
+    padding: 4px;
+    border: 1px solid rgba(255,255,255,.86);
+    border-radius: 12px;
+    background: linear-gradient(130deg, rgba(255,255,255,.88), var(--lg-kind-tint)), #f3f8fd;
+    box-shadow: 0 5px 14px rgba(45,79,118,.08);
+  }
+  body .tooltip .b-catalog_entry-tooltip .b-add_to_list .option {
+    margin: 2px 0;
+    padding: 5px 8px;
+    min-height: 30px;
+    border: 1px solid transparent;
+    border-radius: 8px !important;
+    background: transparent;
+    color: var(--lg-kind-ink);
+    transition: background-color 140ms ease;
+  }
+  body .tooltip .b-catalog_entry-tooltip .b-add_to_list :is(.option, .trigger-arrow):hover {
+    border-color: rgba(255,255,255,.88);
+    background: var(--lg-kind-tint);
+  }
+  body .tooltip .b-catalog_entry-tooltip .b-add_to_list .option.remove-trigger { color: #a64258; }
+  body .tooltip .b-catalog_entry-tooltip .inner > .line-container { margin-top: 6px; }
+  body .tooltip .b-catalog_entry-tooltip .inner > .line-container > .line {
+    display: grid;
+    grid-template-columns: 64px minmax(0, 1fr);
+    align-items: baseline;
+    gap: 6px;
+  }
+  body .tooltip .b-catalog_entry-tooltip .inner > .line-container .key {
+    font-size: 11px;
+    font-weight: 600;
+    line-height: 22px;
+    color: #526b80;
+  }
+  body .tooltip .b-catalog_entry-tooltip .inner > .line-container .value { min-width: 0; line-height: 23px; }
+  body .tooltip .b-catalog_entry-tooltip .inner .b-tag {
+    display: inline-block;
+    margin: 2px 3px 2px 0;
+    padding: 1px 6px;
+    border: 1px solid rgba(255,255,255,.88);
+    border-radius: 6px;
+    color: var(--lg-kind-ink);
+    background: rgba(255,255,255,.52);
+    font-size: 11px;
+    line-height: 18px;
+    text-decoration: none;
+  }
+  body .tooltip .b-catalog_entry-tooltip .inner .b-tag:hover { background: var(--lg-kind-tint); }
+  body .tooltip .b-catalog_entry-tooltip .inner .b-anime_status_tag {
+    padding: 2px 6px;
+    border: 1px solid rgba(255,255,255,.8);
+    border-radius: 6px;
+    color: var(--lg-kind-ink);
+    background: var(--lg-kind-tint);
+    font-size: 11px;
+    line-height: 18px;
+  }
+  body .tooltip .b-catalog_entry-tooltip .inner .b-anime_status_tag.released { color: #3e6b59; background: rgba(151,196,174,.24); }
+  body .tooltip .b-catalog_entry-tooltip .inner > .line[itemprop="name"] {
+    padding: 8px 30px 8px 10px;
+    border: 1px solid rgba(255,255,255,.88);
+    border-radius: 10px;
+    background: linear-gradient(115deg, rgba(255,255,255,.72), var(--lg-kind-tint));
+    box-shadow: inset 0 1px 0 #fff;
+  }
+  body .tooltip .b-catalog_entry-tooltip .inner > .line[itemprop="name"] .name { font-size: 14px; line-height: 20px; font-weight: 600; }
+  body .tooltip:has(.b-catalog_entry-tooltip) .close {
+    top: 16px;
+    right: 16px;
+    width: 26px;
+    height: 26px;
+    border: 1px solid rgba(255,255,255,.9);
+    border-radius: 8px;
+    color: var(--lg-kind-ink);
+    background: rgba(255,255,255,.7);
+    box-shadow: inset 0 1px 0 #fff;
+  }
+  body .tooltip:has(.b-catalog_entry-tooltip) .close:hover { background: var(--lg-kind-tint); }
+  body .tooltip .b-catalog_entry-tooltip :is(a, .trigger-arrow, .option):focus-visible { outline: 2px solid var(--lg-kind-ink); outline-offset: 2px; }
+}
+@media screen and (prefers-reduced-motion: reduce) {
+  body .tooltip .b-catalog_entry-tooltip .b-add_to_list .option { transition: none; }
+}
+
+/* LG COMPONENT 32: PROFILE CONCEPT 02 — IDENTITY RAIL / MAIN GALLERY */
+@media screen {
+  #profiles_show .l-page,
+  #profiles_show .l-top_menu-v2 {
+    width: calc(100% - 48px);
+    max-width: 1240px;
+  }
+  #profiles_show .l-top_menu-v2 { margin-inline: auto; }
+  #profiles_show .l-top_menu-v2 .menu-dropdown .submenu { max-width: min(1240px, calc(100vw - 48px)); }
+  #profiles_show .l-page > div:has(> .profile-head) {
+    display: grid;
+    grid-template-columns: 236px minmax(0, 1fr) minmax(220px, .36fr);
+    gap: 20px;
+    position: relative;
+    isolation: isolate;
+  }
+  #profiles_show .l-page > div:has(> .profile-head)::before {
+    content: "";
+    grid-column: 1;
+    grid-row: 1 / 9;
+    z-index: -1;
+    pointer-events: none;
+    border: 1px solid rgba(255,255,255,.8);
+    border-radius: 24px;
+    background: linear-gradient(145deg, rgba(255,255,255,.42), rgba(211,238,251,.28));
+    box-shadow: inset 0 1px 0 #fff, 0 8px 24px rgba(48,91,137,.06);
+  }
+  #profiles_show .profile-head,
+  #profiles_show .profile-head .c-brief > .avatar,
+  #profiles_show .profile-head .c-info,
+  #profiles_show .profile-content,
+  #profiles_show .profile-content > .cc-2,
+  #profiles_show .profile-content > .cc-2 > .c-right > .cc-2a { display: contents; }
+  #profiles_show .profile-head::before,
+  #profiles_show .profile-head::after,
+  #profiles_show .profile-head .c-brief::before,
+  #profiles_show .profile-head .c-brief::after,
+  #profiles_show .profile-head .c-info::before,
+  #profiles_show .profile-head .c-info::after,
+  #profiles_show .profile-content::before,
+  #profiles_show .profile-content::after { content: none; }
+  #profiles_show .profile-head .c-brief {
+    grid-column: 1;
+    grid-row: 1 / 3;
+    display: flex;
+    flex-direction: column;
+    align-self: start;
+    gap: 18px;
+    width: auto;
+    min-width: 0;
+    margin: 0;
+    padding: 18px 12px 0;
+    float: none;
+  }
+  #profiles_show .profile-head .c-brief .avatar > img {
+    grid-column: 1;
+    grid-row: 1;
+    order: 1;
+    align-self: center;
+    justify-self: center;
+    width: 160px;
+    height: 160px;
+    margin: 0;
+  }
+  #profiles_show .profile-head .c-brief > header.head {
+    grid-column: 1;
+    grid-row: 1;
+    order: 2;
+    align-self: stretch;
+    min-width: 0;
+    width: auto;
+    margin: 0;
+    padding: 0 6px;
+    float: none;
+  }
+  #profiles_show .profile-head .c-brief header.head h1 {
+    max-width: 100%;
+    font-size: 28px;
+    line-height: 1.2;
+    overflow-wrap: anywhere;
+  }
+  #profiles_show .profile-head .c-brief header.head .notice {
+    margin-top: 6px;
+    height: auto;
+    line-height: 18px;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+  #profiles_show .profile-head .c-brief .avatar .profile-actions {
+    grid-column: 1;
+    grid-row: 2;
+    order: 3;
+    align-self: stretch;
+    display: flex;
+    justify-content: center;
+    width: auto;
+    margin: 0;
+  }
+  #profiles_show .profile-head > .c-mobile-actions { display: none; }
+  #profiles_show .profile-head .c-info .c-lists-info {
+    grid-column: 2 / -1;
+    grid-row: 1;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    min-width: 0;
+    width: auto;
+    margin: 0;
+    padding: 0;
+    float: none;
+  }
+  #profiles_show .profile-head .c-lists-info > .b-stats_bar {
+    min-width: 0;
+    margin: 0;
+    padding: 14px;
+    border: 1px solid rgba(255,255,255,.82);
+    border-radius: 20px;
+    background: linear-gradient(125deg, rgba(255,255,255,.42), transparent), rgba(231,246,255,.34);
+    box-shadow: inset 0 1px 0 rgba(255,255,255,.8);
+  }
+  #profiles_show .profile-head .c-lists-info > .b-stats_bar.manga { background: linear-gradient(125deg, rgba(255,255,255,.42), transparent), rgba(226,223,246,.4); }
+  #profiles_show .profile-head .c-lists-info .stat_names { justify-content: flex-start; gap: 2px; margin-bottom: 0; }
+  #profiles_show .profile-head .c-lists-info .stat_name > a { padding-inline: 4px; }
+  #profiles_show .profile-head .c-lists-info .stat_names::-webkit-scrollbar { height: 4px; }
+  #profiles_show .profile-head .c-lists-info .stat_names::-webkit-scrollbar-track { background: transparent; }
+  #profiles_show .profile-head .c-lists-info .stat_names::-webkit-scrollbar-thumb { border-radius: 4px; background: var(--lg-stat-soft); }
+  #profiles_show .profile-content > .cc-2 > .c-right > .block {
+    grid-column: 2 / -1;
+    grid-row: 3 / 8;
+    align-self: stretch;
+    min-width: 0;
+    margin: 0;
+    padding: 14px;
+    border: 1px solid rgba(255,255,255,.8);
+    border-radius: 22px;
+    background: rgba(237,248,255,.32);
+    box-shadow: inset 0 1px 0 rgba(255,255,255,.72);
+  }
+  #profiles_show .cc-favourites { gap: 16px 12px; padding: 4px; }
+  #profiles_show .profile-content > .cc-2 > .c-right > .cc-2a > .c-column {
+    grid-column: 1;
+    align-self: start;
+    width: auto;
+    min-width: 0;
+    margin: 0 12px;
+    background: rgba(247,252,255,.28);
+  }
+  #profiles_show .profile-content > .cc-2 > .c-right > .cc-2a > .c-column:has(> .cc-friends) { grid-row: 3; }
+  #profiles_show .profile-content > .cc-2 > .c-right > .cc-2a > .c-column:has(> .b-clubs) { grid-row: 4; }
+  #profiles_show .profile-content .cc-friends { gap: 6px; }
+  #profiles_show .profile-content .cc-friends .avatar > img { width: 32px; height: 32px; }
+  #profiles_show .profile-content > .cc-2 > .c-left {
+    grid-column: 2;
+    grid-row: 2;
+    min-width: 0;
+    margin: 0;
+    padding: 14px;
+    border: 1px solid rgba(255,255,255,.8);
+    border-radius: 20px;
+    background: rgba(237,248,255,.32);
+    box-shadow: inset 0 1px 0 rgba(255,255,255,.72);
+  }
+  #profiles_show .profile-content .activity { width: 100%; }
+  #profiles_show .profile-content .activity > .graph { flex: none; height: 140px; min-height: 0; }
+  #profiles_show .profile-head > .c-history {
+    grid-column: 3;
+    grid-row: 2;
+    width: auto;
+    min-width: 0;
+    margin: 0;
+    padding: 14px;
+    float: none;
+    align-self: stretch;
+    background: rgba(237,248,255,.46);
+    border-radius: 20px;
+  }
+  #profiles_show .profile-head > .c-history .entry img { height: 44px; width: auto; }
+  #profiles_show .profile-head > .c-history .entry > a {
+    display: grid;
+    grid-template-columns: 32px minmax(0, 1fr);
+    gap: 2px 10px;
+    align-items: start;
+  }
+  #profiles_show .profile-head > .c-history .entry .image-name { display: contents; }
+  #profiles_show .profile-head > .c-history .entry picture { grid-column: 1; grid-row: 1 / 4; }
+  #profiles_show .profile-head > .c-history .entry img { float: none; max-width: 32px; margin: 2px 0 0; }
+  #profiles_show .profile-head > .c-history .entry :is(.title, .misc) { grid-column: 2; min-width: 0; margin: 0; }
+  #profiles_show .profile-head > .c-history .entry .title { grid-row: 1; }
+  #profiles_show .profile-head > .c-history .entry .misc:not(.date) { grid-row: 2; }
+  #profiles_show .profile-head > .c-history .entry .date { grid-row: 3; }
+  #profiles_show .profile-head > .c-history > .subheadline,
+  #profiles_show .profile-content .activity > .title { margin-bottom: 12px; font-size: 13px; line-height: 20px; }
+  #profiles_show .profile-content > .achievements { grid-column: 2 / -1; grid-row: 8; min-width: 0; margin: 0; padding: 14px; }
+  #profiles_show .profile-content > .block:not(.achievements):not(.cc-2) { grid-column: 2 / -1; min-width: 0; margin: 0; }
+}
+@media screen and (max-width: 1100px) {
+  #profiles_show .l-page { width: calc(100% - 24px); padding: 16px; }
+  #profiles_show .l-top_menu-v2 { width: calc(100% - 24px); }
+  #profiles_show .l-page > div:has(> .profile-head) { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  #profiles_show .l-page > div:has(> .profile-head)::before { grid-column: 1 / -1; grid-row: 1 / 4; }
+  #profiles_show .profile-head .c-brief { display: contents; }
+  #profiles_show .profile-head .c-brief .avatar > img { grid-column: 1; grid-row: 1 / 3; margin-top: 16px; }
+  #profiles_show .profile-head .c-brief > header.head { grid-column: 2; grid-row: 1; align-self: end; padding: 16px 16px 0 0; }
+  #profiles_show .profile-head .c-brief .avatar .profile-actions { grid-column: 2; grid-row: 2; justify-content: flex-start; margin: 0; }
+  #profiles_show .profile-content > .cc-2 > .c-right > .cc-2a > .c-column:has(> .cc-friends) { grid-column: 1; grid-row: 3; margin-top: 0; }
+  #profiles_show .profile-content > .cc-2 > .c-right > .cc-2a > .c-column:has(> .b-clubs) { grid-column: 2; grid-row: 3; }
+  #profiles_show .profile-head .c-info .c-lists-info { grid-column: 1 / -1; grid-row: 4; }
+  #profiles_show .profile-content > .cc-2 > .c-right > .block { grid-column: 1 / -1; grid-row: 7; }
+  #profiles_show .profile-content > .cc-2 > .c-left { grid-column: 1; grid-row: 5; }
+  #profiles_show .profile-head > .c-history { grid-column: 2; grid-row: 5; margin: 0; }
+  #profiles_show .profile-content > .achievements { grid-column: 1 / -1; }
+  #profiles_show .profile-content > .block:not(.achievements):not(.cc-2) { grid-column: 1 / -1; }
+}
+@media screen and (max-width: 600px) {
+  #profiles_show .profile-content > .cc-2 > .c-left { grid-column: 1 / -1; grid-row: 5; }
+  #profiles_show .profile-head > .c-history { grid-column: 1 / -1; grid-row: 6; }
+  #profiles_show .profile-head .c-info .c-lists-info { grid-template-columns: minmax(0, 1fr); }
+  #profiles_show .cc-favourites { gap: 12px 6px; padding: 0; }
+}
